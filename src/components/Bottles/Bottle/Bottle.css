@@ -1,0 +1,9 @@
+.bottle-card {
+    border: 2px solid salmon; 
+    border-radius: 20px;
+    padding: 20px;
+}
+
+.bottle-btn {
+    border: 2px solid magenta;
+}

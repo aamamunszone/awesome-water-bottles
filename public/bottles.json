@@ -1,0 +1,8054 @@
+{
+  "status": "success",
+  "message": "Fetched all bottles successfully",
+  "data": [
+    {
+      "id": 1,
+      "name": "PureSip Pro Cup",
+      "brand": "PureSip",
+      "category": "Premium",
+      "capacity": "1.5L",
+      "price": 23.29,
+      "originalPrice": 27.84,
+      "discountPercent": 16,
+      "inStock": true,
+      "colorsAvailable": [
+        "Blue"
+      ],
+      "tags": [
+        "durable",
+        "insulated"
+      ],
+      "isNew": true,
+      "saleCount": 1036,
+      "ratings": {
+        "average": 4.7,
+        "count": 38
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Gym",
+        "Hiking",
+        "Camping"
+      ],
+      "details": {
+        "material": "Stainless Steel",
+        "dimensions": {
+          "height": "30cm",
+          "diameter": "9cm"
+        },
+        "weight": "329g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": false,
+          "cold": false
+        },
+        "lifespan": "5 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "Germany",
+          "warranty": "3 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User0A",
+          "rating": 4,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User0B",
+          "rating": 5,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User0C",
+          "rating": 4,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=ThermaGuardBottle"
+    },
+    {
+      "id": 2,
+      "name": "HydroMax Stainless Steel",
+      "brand": "HydroMax",
+      "category": "Premium",
+      "capacity": "1.5L",
+      "price": 29.29,
+      "originalPrice": 34.12,
+      "discountPercent": 14,
+      "inStock": true,
+      "colorsAvailable": [
+        "Green",
+        "Orange",
+        "Silver",
+        "Red"
+      ],
+      "tags": [
+        "bpa-free",
+        "spill-proof",
+        "lightweight"
+      ],
+      "isNew": true,
+      "saleCount": 1726,
+      "ratings": {
+        "average": 4.2,
+        "count": 341
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Office",
+        "Travel"
+      ],
+      "details": {
+        "material": "Plastic",
+        "dimensions": {
+          "height": "22cm",
+          "diameter": "5cm"
+        },
+        "weight": "464g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": true,
+          "cold": false
+        },
+        "lifespan": "9 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "USA",
+          "warranty": "3 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User1A",
+          "rating": 4,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User1B",
+          "rating": 5,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User1C",
+          "rating": 3,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=EcoBottle"
+    },
+    {
+      "id": 3,
+      "name": "Streamline Classic Steel",
+      "brand": "Streamline",
+      "category": "Office",
+      "capacity": "1.5L",
+      "price": 48.68,
+      "originalPrice": 59.45,
+      "discountPercent": 18,
+      "inStock": false,
+      "colorsAvailable": [
+        "Red",
+        "White",
+        "Green"
+      ],
+      "tags": [
+        "leak-proof",
+        "bpa-free",
+        "lightweight"
+      ],
+      "isNew": true,
+      "saleCount": 3810,
+      "ratings": {
+        "average": 4.8,
+        "count": 192
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Hiking",
+        "Camping"
+      ],
+      "details": {
+        "material": "Aluminum",
+        "dimensions": {
+          "height": "17cm",
+          "diameter": "8cm"
+        },
+        "weight": "294g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": true,
+          "cold": false
+        },
+        "lifespan": "6 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "Sweden",
+          "warranty": "1 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User2A",
+          "rating": 5,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User2B",
+          "rating": 5,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User2C",
+          "rating": 5,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=StreamlineBottle"
+    },
+    {
+      "id": 4,
+      "name": "BlueWave Ultra Jug",
+      "brand": "BlueWave",
+      "category": "Office",
+      "capacity": "750ml",
+      "price": 18.17,
+      "originalPrice": 20.02,
+      "discountPercent": 9,
+      "inStock": true,
+      "colorsAvailable": [
+        "Silver"
+      ],
+      "tags": [
+        "spill-proof",
+        "eco-friendly",
+        "bpa-free"
+      ],
+      "isNew": false,
+      "saleCount": 4419,
+      "ratings": {
+        "average": 4.4,
+        "count": 58
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Camping",
+        "Travel"
+      ],
+      "details": {
+        "material": "Plastic",
+        "dimensions": {
+          "height": "28cm",
+          "diameter": "7cm"
+        },
+        "weight": "354g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": true,
+          "cold": true
+        },
+        "lifespan": "9 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "Sweden",
+          "warranty": "1 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User3A",
+          "rating": 3,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User3B",
+          "rating": 3,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User3C",
+          "rating": 3,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=EcoBottle"
+    },
+    {
+      "id": 5,
+      "name": "EcoBottle Ultra Steel",
+      "brand": "EcoBottle",
+      "category": "Standard",
+      "capacity": "1.5L",
+      "price": 20.56,
+      "originalPrice": 23.76,
+      "discountPercent": 13,
+      "inStock": true,
+      "colorsAvailable": [
+        "Orange"
+      ],
+      "tags": [
+        "insulated",
+        "eco-friendly"
+      ],
+      "isNew": false,
+      "saleCount": 4605,
+      "ratings": {
+        "average": 4.2,
+        "count": 214
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Gym",
+        "Office",
+        "Camping"
+      ],
+      "details": {
+        "material": "Plastic",
+        "dimensions": {
+          "height": "29cm",
+          "diameter": "5cm"
+        },
+        "weight": "462g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": true,
+          "cold": false
+        },
+        "lifespan": "3 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "Japan",
+          "warranty": "3 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User4A",
+          "rating": 4,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User4B",
+          "rating": 4,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User4C",
+          "rating": 3,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=EcoBottle"
+    },
+    {
+      "id": 6,
+      "name": "AquaPure Stainless Jug",
+      "brand": "AquaPure",
+      "category": "Sport",
+      "capacity": "1L",
+      "price": 16.4,
+      "originalPrice": 24.04,
+      "discountPercent": 32,
+      "inStock": true,
+      "colorsAvailable": [
+        "White",
+        "Silver",
+        "Yellow"
+      ],
+      "tags": [
+        "leak-proof",
+        "bpa-free",
+        "eco-friendly"
+      ],
+      "isNew": false,
+      "saleCount": 1196,
+      "ratings": {
+        "average": 3.8,
+        "count": 16
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Camping",
+        "Gym"
+      ],
+      "details": {
+        "material": "Plastic",
+        "dimensions": {
+          "height": "25cm",
+          "diameter": "9cm"
+        },
+        "weight": "412g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": false,
+          "cold": false
+        },
+        "lifespan": "7 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "China",
+          "warranty": "3 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User5A",
+          "rating": 5,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User5B",
+          "rating": 3,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User5C",
+          "rating": 4,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=CrystalFlowBottle"
+    },
+    {
+      "id": 7,
+      "name": "AquaPure Thermo Cup",
+      "brand": "AquaPure",
+      "category": "Sport",
+      "capacity": "750ml",
+      "price": 21.73,
+      "originalPrice": 23.95,
+      "discountPercent": 9,
+      "inStock": true,
+      "colorsAvailable": [
+        "Purple",
+        "Red",
+        "Green"
+      ],
+      "tags": [
+        "leak-proof",
+        "stainless steel"
+      ],
+      "isNew": false,
+      "saleCount": 3121,
+      "ratings": {
+        "average": 4.1,
+        "count": 263
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Travel"
+      ],
+      "details": {
+        "material": "Aluminum",
+        "dimensions": {
+          "height": "16cm",
+          "diameter": "9cm"
+        },
+        "weight": "453g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": true,
+          "cold": true
+        },
+        "lifespan": "9 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "Sweden",
+          "warranty": "2 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User6A",
+          "rating": 5,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User6B",
+          "rating": 3,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User6C",
+          "rating": 5,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=AquaBottle"
+    },
+    {
+      "id": 8,
+      "name": "CrystalFlow Ultra Jug",
+      "brand": "CrystalFlow",
+      "category": "Office",
+      "capacity": "750ml",
+      "price": 34.69,
+      "originalPrice": 50.64,
+      "discountPercent": 31,
+      "inStock": true,
+      "colorsAvailable": [
+        "Yellow"
+      ],
+      "tags": [
+        "bpa-free",
+        "leak-proof"
+      ],
+      "isNew": true,
+      "saleCount": 2687,
+      "ratings": {
+        "average": 4.2,
+        "count": 437
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Travel",
+        "Office",
+        "Hiking"
+      ],
+      "details": {
+        "material": "Stainless Steel",
+        "dimensions": {
+          "height": "17cm",
+          "diameter": "10cm"
+        },
+        "weight": "423g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": true,
+          "cold": false
+        },
+        "lifespan": "10 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "China",
+          "warranty": "2 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User7A",
+          "rating": 5,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User7B",
+          "rating": 4,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User7C",
+          "rating": 5,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=CrystalFlowBottle"
+    },
+    {
+      "id": 9,
+      "name": "HydroMax Pro Steel",
+      "brand": "HydroMax",
+      "category": "Premium",
+      "capacity": "1L",
+      "price": 22.3,
+      "originalPrice": 29.62,
+      "discountPercent": 25,
+      "inStock": true,
+      "colorsAvailable": [
+        "Orange",
+        "Silver"
+      ],
+      "tags": [
+        "spill-proof",
+        "eco-friendly",
+        "lightweight",
+        "durable"
+      ],
+      "isNew": false,
+      "saleCount": 3186,
+      "ratings": {
+        "average": 4.7,
+        "count": 306
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Office"
+      ],
+      "details": {
+        "material": "Aluminum",
+        "dimensions": {
+          "height": "16cm",
+          "diameter": "8cm"
+        },
+        "weight": "416g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": false,
+          "cold": true
+        },
+        "lifespan": "3 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "Germany",
+          "warranty": "1 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User8A",
+          "rating": 4,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User8B",
+          "rating": 3,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User8C",
+          "rating": 5,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=StreamlineBottle"
+    },
+    {
+      "id": 10,
+      "name": "HydroMax Stainless Jug",
+      "brand": "HydroMax",
+      "category": "Eco-Friendly",
+      "capacity": "1L",
+      "price": 41.21,
+      "originalPrice": 49.41,
+      "discountPercent": 17,
+      "inStock": true,
+      "colorsAvailable": [
+        "White",
+        "Red"
+      ],
+      "tags": [
+        "durable",
+        "bpa-free"
+      ],
+      "isNew": true,
+      "saleCount": 3881,
+      "ratings": {
+        "average": 4.2,
+        "count": 421
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Home"
+      ],
+      "details": {
+        "material": "Stainless Steel",
+        "dimensions": {
+          "height": "29cm",
+          "diameter": "7cm"
+        },
+        "weight": "394g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": true,
+          "cold": false
+        },
+        "lifespan": "9 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "USA",
+          "warranty": "1 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User9A",
+          "rating": 5,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User9B",
+          "rating": 5,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User9C",
+          "rating": 5,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=CrystalFlowBottle"
+    },
+    {
+      "id": 11,
+      "name": "EcoBottle Pro Bottle",
+      "brand": "EcoBottle",
+      "category": "Sport",
+      "capacity": "1L",
+      "price": 35.6,
+      "originalPrice": 49.99,
+      "discountPercent": 29,
+      "inStock": true,
+      "colorsAvailable": [
+        "Blue",
+        "Red"
+      ],
+      "tags": [
+        "lightweight",
+        "bpa-free",
+        "insulated"
+      ],
+      "isNew": true,
+      "saleCount": 1400,
+      "ratings": {
+        "average": 3.9,
+        "count": 41
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Hiking"
+      ],
+      "details": {
+        "material": "Glass",
+        "dimensions": {
+          "height": "29cm",
+          "diameter": "10cm"
+        },
+        "weight": "230g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": false,
+          "cold": true
+        },
+        "lifespan": "5 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "China",
+          "warranty": "2 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User10A",
+          "rating": 4,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User10B",
+          "rating": 4,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User10C",
+          "rating": 4,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=HydroBottle"
+    },
+    {
+      "id": 12,
+      "name": "Streamline Thermo Cup",
+      "brand": "Streamline",
+      "category": "Premium",
+      "capacity": "1L",
+      "price": 23.5,
+      "originalPrice": 30.31,
+      "discountPercent": 22,
+      "inStock": true,
+      "colorsAvailable": [
+        "Silver"
+      ],
+      "tags": [
+        "bpa-free",
+        "lightweight",
+        "spill-proof"
+      ],
+      "isNew": true,
+      "saleCount": 3694,
+      "ratings": {
+        "average": 4.9,
+        "count": 451
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Camping"
+      ],
+      "details": {
+        "material": "Stainless Steel",
+        "dimensions": {
+          "height": "29cm",
+          "diameter": "8cm"
+        },
+        "weight": "305g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": true,
+          "cold": false
+        },
+        "lifespan": "8 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "USA",
+          "warranty": "1 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User11A",
+          "rating": 4,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User11B",
+          "rating": 5,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User11C",
+          "rating": 5,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=CrystalFlowBottle"
+    },
+    {
+      "id": 13,
+      "name": "HydroMax Stainless Cup",
+      "brand": "HydroMax",
+      "category": "Standard",
+      "capacity": "1.5L",
+      "price": 47.94,
+      "originalPrice": 52.94,
+      "discountPercent": 9,
+      "inStock": true,
+      "colorsAvailable": [
+        "Purple",
+        "Black",
+        "Yellow"
+      ],
+      "tags": [
+        "spill-proof",
+        "leak-proof",
+        "bpa-free",
+        "lightweight"
+      ],
+      "isNew": true,
+      "saleCount": 4220,
+      "ratings": {
+        "average": 4.5,
+        "count": 213
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Camping"
+      ],
+      "details": {
+        "material": "Glass",
+        "dimensions": {
+          "height": "27cm",
+          "diameter": "10cm"
+        },
+        "weight": "414g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": false,
+          "cold": true
+        },
+        "lifespan": "9 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "Japan",
+          "warranty": "3 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User12A",
+          "rating": 5,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User12B",
+          "rating": 4,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User12C",
+          "rating": 5,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=StreamlineBottle"
+    },
+    {
+      "id": 14,
+      "name": "ThermaGuard Classic Cup",
+      "brand": "ThermaGuard",
+      "category": "Eco-Friendly",
+      "capacity": "750ml",
+      "price": 38.02,
+      "originalPrice": 45.65,
+      "discountPercent": 17,
+      "inStock": false,
+      "colorsAvailable": [
+        "Orange",
+        "Yellow"
+      ],
+      "tags": [
+        "durable",
+        "bpa-free",
+        "eco-friendly",
+        "spill-proof"
+      ],
+      "isNew": true,
+      "saleCount": 1180,
+      "ratings": {
+        "average": 4.9,
+        "count": 59
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Camping",
+        "Hiking",
+        "Office"
+      ],
+      "details": {
+        "material": "Plastic",
+        "dimensions": {
+          "height": "16cm",
+          "diameter": "8cm"
+        },
+        "weight": "397g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": false,
+          "cold": false
+        },
+        "lifespan": "7 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "China",
+          "warranty": "3 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User13A",
+          "rating": 3,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User13B",
+          "rating": 3,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User13C",
+          "rating": 3,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=EverCoolBottle"
+    },
+    {
+      "id": 15,
+      "name": "ThermaGuard Stainless Steel",
+      "brand": "ThermaGuard",
+      "category": "Eco-Friendly",
+      "capacity": "1L",
+      "price": 38.04,
+      "originalPrice": 48.19,
+      "discountPercent": 21,
+      "inStock": true,
+      "colorsAvailable": [
+        "Blue",
+        "White",
+        "Red"
+      ],
+      "tags": [
+        "insulated",
+        "stainless steel",
+        "bpa-free"
+      ],
+      "isNew": false,
+      "saleCount": 2370,
+      "ratings": {
+        "average": 4.7,
+        "count": 361
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Hiking",
+        "Camping"
+      ],
+      "details": {
+        "material": "Plastic",
+        "dimensions": {
+          "height": "29cm",
+          "diameter": "5cm"
+        },
+        "weight": "341g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": true,
+          "cold": true
+        },
+        "lifespan": "7 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "Germany",
+          "warranty": "1 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User14A",
+          "rating": 4,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User14B",
+          "rating": 3,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User14C",
+          "rating": 3,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=AquaBottle"
+    },
+    {
+      "id": 16,
+      "name": "VitalHydrate Classic Jug",
+      "brand": "VitalHydrate",
+      "category": "Travel",
+      "capacity": "1.5L",
+      "price": 29.7,
+      "originalPrice": 41.59,
+      "discountPercent": 29,
+      "inStock": true,
+      "colorsAvailable": [
+        "Black",
+        "White",
+        "Green",
+        "Blue"
+      ],
+      "tags": [
+        "leak-proof",
+        "bpa-free",
+        "durable"
+      ],
+      "isNew": true,
+      "saleCount": 2562,
+      "ratings": {
+        "average": 3.8,
+        "count": 260
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Camping"
+      ],
+      "details": {
+        "material": "Plastic",
+        "dimensions": {
+          "height": "23cm",
+          "diameter": "9cm"
+        },
+        "weight": "448g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": true,
+          "cold": false
+        },
+        "lifespan": "10 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "China",
+          "warranty": "2 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User15A",
+          "rating": 4,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User15B",
+          "rating": 4,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User15C",
+          "rating": 5,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=BlueWaveBottle"
+    },
+    {
+      "id": 17,
+      "name": "HydroMax Classic Bottle",
+      "brand": "HydroMax",
+      "category": "Travel",
+      "capacity": "750ml",
+      "price": 24.89,
+      "originalPrice": 33.01,
+      "discountPercent": 25,
+      "inStock": false,
+      "colorsAvailable": [
+        "Orange",
+        "Red",
+        "White",
+        "Silver"
+      ],
+      "tags": [
+        "durable",
+        "stainless steel"
+      ],
+      "isNew": true,
+      "saleCount": 3143,
+      "ratings": {
+        "average": 3.6,
+        "count": 269
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Home"
+      ],
+      "details": {
+        "material": "Stainless Steel",
+        "dimensions": {
+          "height": "24cm",
+          "diameter": "8cm"
+        },
+        "weight": "243g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": false,
+          "cold": false
+        },
+        "lifespan": "6 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "China",
+          "warranty": "1 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User16A",
+          "rating": 3,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User16B",
+          "rating": 3,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User16C",
+          "rating": 3,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=ThermaGuardBottle"
+    },
+    {
+      "id": 18,
+      "name": "HydroMax Ultra Bottle",
+      "brand": "HydroMax",
+      "category": "Eco-Friendly",
+      "capacity": "1L",
+      "price": 26.65,
+      "originalPrice": 35.88,
+      "discountPercent": 26,
+      "inStock": false,
+      "colorsAvailable": [
+        "Blue"
+      ],
+      "tags": [
+        "lightweight",
+        "spill-proof"
+      ],
+      "isNew": false,
+      "saleCount": 4816,
+      "ratings": {
+        "average": 3.6,
+        "count": 239
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Travel"
+      ],
+      "details": {
+        "material": "Aluminum",
+        "dimensions": {
+          "height": "21cm",
+          "diameter": "6cm"
+        },
+        "weight": "418g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": true,
+          "cold": false
+        },
+        "lifespan": "10 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "USA",
+          "warranty": "3 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User17A",
+          "rating": 4,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User17B",
+          "rating": 3,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User17C",
+          "rating": 4,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=CrystalFlowBottle"
+    },
+    {
+      "id": 19,
+      "name": "EverCool Ultra Jug",
+      "brand": "EverCool",
+      "category": "Office",
+      "capacity": "750ml",
+      "price": 20.03,
+      "originalPrice": 25.64,
+      "discountPercent": 22,
+      "inStock": true,
+      "colorsAvailable": [
+        "Purple",
+        "Silver",
+        "Black",
+        "Yellow"
+      ],
+      "tags": [
+        "bpa-free",
+        "insulated",
+        "spill-proof",
+        "leak-proof"
+      ],
+      "isNew": false,
+      "saleCount": 1276,
+      "ratings": {
+        "average": 4.5,
+        "count": 174
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Hiking",
+        "Gym",
+        "Home"
+      ],
+      "details": {
+        "material": "Plastic",
+        "dimensions": {
+          "height": "24cm",
+          "diameter": "7cm"
+        },
+        "weight": "257g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": true,
+          "cold": false
+        },
+        "lifespan": "6 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "Sweden",
+          "warranty": "3 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User18A",
+          "rating": 5,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User18B",
+          "rating": 3,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User18C",
+          "rating": 3,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=CrystalFlowBottle"
+    },
+    {
+      "id": 20,
+      "name": "VitalHydrate Classic Cup",
+      "brand": "VitalHydrate",
+      "category": "Sport",
+      "capacity": "750ml",
+      "price": 27.48,
+      "originalPrice": 35.08,
+      "discountPercent": 22,
+      "inStock": true,
+      "colorsAvailable": [
+        "Purple",
+        "Black",
+        "Silver"
+      ],
+      "tags": [
+        "eco-friendly",
+        "stainless steel",
+        "bpa-free"
+      ],
+      "isNew": false,
+      "saleCount": 2724,
+      "ratings": {
+        "average": 4.6,
+        "count": 78
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Hiking",
+        "Camping"
+      ],
+      "details": {
+        "material": "Plastic",
+        "dimensions": {
+          "height": "28cm",
+          "diameter": "8cm"
+        },
+        "weight": "218g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": true,
+          "cold": false
+        },
+        "lifespan": "8 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "Germany",
+          "warranty": "2 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User19A",
+          "rating": 5,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User19B",
+          "rating": 4,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User19C",
+          "rating": 4,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=VitalHydrateBottle"
+    },
+    {
+      "id": 21,
+      "name": "HydroMax Thermo Cup",
+      "brand": "HydroMax",
+      "category": "Standard",
+      "capacity": "750ml",
+      "price": 18.55,
+      "originalPrice": 22.29,
+      "discountPercent": 17,
+      "inStock": true,
+      "colorsAvailable": [
+        "Silver",
+        "Purple"
+      ],
+      "tags": [
+        "leak-proof",
+        "eco-friendly",
+        "spill-proof"
+      ],
+      "isNew": true,
+      "saleCount": 1363,
+      "ratings": {
+        "average": 4.9,
+        "count": 242
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Home",
+        "Office"
+      ],
+      "details": {
+        "material": "Glass",
+        "dimensions": {
+          "height": "29cm",
+          "diameter": "5cm"
+        },
+        "weight": "276g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": true,
+          "cold": false
+        },
+        "lifespan": "6 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "Sweden",
+          "warranty": "3 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User20A",
+          "rating": 3,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User20B",
+          "rating": 5,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User20C",
+          "rating": 5,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=HydroBottle"
+    },
+    {
+      "id": 22,
+      "name": "CrystalFlow Pro Steel",
+      "brand": "CrystalFlow",
+      "category": "Standard",
+      "capacity": "1.5L",
+      "price": 23.52,
+      "originalPrice": 30.71,
+      "discountPercent": 23,
+      "inStock": false,
+      "colorsAvailable": [
+        "Yellow",
+        "Black",
+        "Orange",
+        "Silver"
+      ],
+      "tags": [
+        "stainless steel",
+        "eco-friendly"
+      ],
+      "isNew": true,
+      "saleCount": 3039,
+      "ratings": {
+        "average": 4.6,
+        "count": 150
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Camping"
+      ],
+      "details": {
+        "material": "Stainless Steel",
+        "dimensions": {
+          "height": "19cm",
+          "diameter": "5cm"
+        },
+        "weight": "399g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": true,
+          "cold": true
+        },
+        "lifespan": "9 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "China",
+          "warranty": "2 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User21A",
+          "rating": 5,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User21B",
+          "rating": 3,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User21C",
+          "rating": 4,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=ThermaGuardBottle"
+    },
+    {
+      "id": 23,
+      "name": "ThermaGuard Pro Jug",
+      "brand": "ThermaGuard",
+      "category": "Office",
+      "capacity": "750ml",
+      "price": 32.66,
+      "originalPrice": 37.43,
+      "discountPercent": 13,
+      "inStock": false,
+      "colorsAvailable": [
+        "Orange",
+        "Red"
+      ],
+      "tags": [
+        "insulated",
+        "leak-proof"
+      ],
+      "isNew": true,
+      "saleCount": 2453,
+      "ratings": {
+        "average": 4.1,
+        "count": 207
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Camping",
+        "Hiking",
+        "Office"
+      ],
+      "details": {
+        "material": "Aluminum",
+        "dimensions": {
+          "height": "17cm",
+          "diameter": "6cm"
+        },
+        "weight": "350g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": true,
+          "cold": false
+        },
+        "lifespan": "6 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "Japan",
+          "warranty": "3 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User22A",
+          "rating": 3,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User22B",
+          "rating": 5,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User22C",
+          "rating": 3,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=PureSipBottle"
+    },
+    {
+      "id": 24,
+      "name": "CrystalFlow Ultra Steel",
+      "brand": "CrystalFlow",
+      "category": "Eco-Friendly",
+      "capacity": "1.5L",
+      "price": 40.44,
+      "originalPrice": 60.36,
+      "discountPercent": 33,
+      "inStock": false,
+      "colorsAvailable": [
+        "Purple",
+        "Silver",
+        "Red"
+      ],
+      "tags": [
+        "insulated",
+        "eco-friendly"
+      ],
+      "isNew": false,
+      "saleCount": 3243,
+      "ratings": {
+        "average": 4.7,
+        "count": 103
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Hiking",
+        "Office",
+        "Travel"
+      ],
+      "details": {
+        "material": "Aluminum",
+        "dimensions": {
+          "height": "22cm",
+          "diameter": "6cm"
+        },
+        "weight": "382g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": true,
+          "cold": true
+        },
+        "lifespan": "5 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "Japan",
+          "warranty": "2 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User23A",
+          "rating": 4,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User23B",
+          "rating": 3,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User23C",
+          "rating": 5,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=CrystalFlowBottle"
+    },
+    {
+      "id": 25,
+      "name": "HydroMax Pro Jug",
+      "brand": "HydroMax",
+      "category": "Office",
+      "capacity": "750ml",
+      "price": 31.72,
+      "originalPrice": 41.07,
+      "discountPercent": 23,
+      "inStock": true,
+      "colorsAvailable": [
+        "Green",
+        "Orange",
+        "Red"
+      ],
+      "tags": [
+        "stainless steel",
+        "lightweight"
+      ],
+      "isNew": true,
+      "saleCount": 1620,
+      "ratings": {
+        "average": 4.3,
+        "count": 142
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Camping",
+        "Home"
+      ],
+      "details": {
+        "material": "Plastic",
+        "dimensions": {
+          "height": "15cm",
+          "diameter": "8cm"
+        },
+        "weight": "224g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": true,
+          "cold": true
+        },
+        "lifespan": "6 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "USA",
+          "warranty": "3 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User24A",
+          "rating": 5,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User24B",
+          "rating": 3,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User24C",
+          "rating": 5,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=AquaBottle"
+    },
+    {
+      "id": 26,
+      "name": "BlueWave Thermo Cup",
+      "brand": "BlueWave",
+      "category": "Premium",
+      "capacity": "1.5L",
+      "price": 48.16,
+      "originalPrice": 54.13,
+      "discountPercent": 11,
+      "inStock": true,
+      "colorsAvailable": [
+        "Silver",
+        "Red",
+        "Black",
+        "Yellow"
+      ],
+      "tags": [
+        "durable",
+        "insulated",
+        "stainless steel"
+      ],
+      "isNew": true,
+      "saleCount": 2119,
+      "ratings": {
+        "average": 4.5,
+        "count": 429
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Gym",
+        "Home"
+      ],
+      "details": {
+        "material": "Aluminum",
+        "dimensions": {
+          "height": "23cm",
+          "diameter": "6cm"
+        },
+        "weight": "330g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": false,
+          "cold": true
+        },
+        "lifespan": "3 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "China",
+          "warranty": "3 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User25A",
+          "rating": 5,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User25B",
+          "rating": 5,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User25C",
+          "rating": 4,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=HydroBottle"
+    },
+    {
+      "id": 27,
+      "name": "EcoBottle Classic Cup",
+      "brand": "EcoBottle",
+      "category": "Standard",
+      "capacity": "1L",
+      "price": 17.28,
+      "originalPrice": 23.59,
+      "discountPercent": 27,
+      "inStock": false,
+      "colorsAvailable": [
+        "Purple",
+        "Red"
+      ],
+      "tags": [
+        "insulated",
+        "lightweight",
+        "leak-proof"
+      ],
+      "isNew": true,
+      "saleCount": 4241,
+      "ratings": {
+        "average": 4.2,
+        "count": 386
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Camping",
+        "Travel",
+        "Home"
+      ],
+      "details": {
+        "material": "Glass",
+        "dimensions": {
+          "height": "19cm",
+          "diameter": "8cm"
+        },
+        "weight": "494g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": false,
+          "cold": false
+        },
+        "lifespan": "9 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "China",
+          "warranty": "1 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User26A",
+          "rating": 5,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User26B",
+          "rating": 3,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User26C",
+          "rating": 5,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=PureSipBottle"
+    },
+    {
+      "id": 28,
+      "name": "PureSip Thermo Bottle",
+      "brand": "PureSip",
+      "category": "Sport",
+      "capacity": "750ml",
+      "price": 32.12,
+      "originalPrice": 44.87,
+      "discountPercent": 28,
+      "inStock": true,
+      "colorsAvailable": [
+        "Blue",
+        "Silver",
+        "Black",
+        "White"
+      ],
+      "tags": [
+        "bpa-free",
+        "stainless steel"
+      ],
+      "isNew": false,
+      "saleCount": 3730,
+      "ratings": {
+        "average": 4.8,
+        "count": 90
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Hiking"
+      ],
+      "details": {
+        "material": "Stainless Steel",
+        "dimensions": {
+          "height": "28cm",
+          "diameter": "5cm"
+        },
+        "weight": "450g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": false,
+          "cold": false
+        },
+        "lifespan": "3 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "Sweden",
+          "warranty": "1 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User27A",
+          "rating": 3,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User27B",
+          "rating": 5,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User27C",
+          "rating": 4,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=AquaBottle"
+    },
+    {
+      "id": 29,
+      "name": "Streamline Thermo Steel",
+      "brand": "Streamline",
+      "category": "Office",
+      "capacity": "500ml",
+      "price": 42.03,
+      "originalPrice": 62.74,
+      "discountPercent": 33,
+      "inStock": true,
+      "colorsAvailable": [
+        "Black"
+      ],
+      "tags": [
+        "insulated",
+        "stainless steel",
+        "eco-friendly",
+        "bpa-free"
+      ],
+      "isNew": true,
+      "saleCount": 3341,
+      "ratings": {
+        "average": 4.6,
+        "count": 355
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Office",
+        "Home",
+        "Camping"
+      ],
+      "details": {
+        "material": "Stainless Steel",
+        "dimensions": {
+          "height": "28cm",
+          "diameter": "7cm"
+        },
+        "weight": "422g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": true,
+          "cold": true
+        },
+        "lifespan": "10 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "USA",
+          "warranty": "1 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User28A",
+          "rating": 4,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User28B",
+          "rating": 3,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User28C",
+          "rating": 4,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=AquaBottle"
+    },
+    {
+      "id": 30,
+      "name": "Streamline Stainless Bottle",
+      "brand": "Streamline",
+      "category": "Sport",
+      "capacity": "750ml",
+      "price": 13.04,
+      "originalPrice": 16.6,
+      "discountPercent": 21,
+      "inStock": true,
+      "colorsAvailable": [
+        "Purple",
+        "Green",
+        "Blue"
+      ],
+      "tags": [
+        "eco-friendly",
+        "lightweight"
+      ],
+      "isNew": true,
+      "saleCount": 2182,
+      "ratings": {
+        "average": 3.9,
+        "count": 311
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Gym",
+        "Office"
+      ],
+      "details": {
+        "material": "Aluminum",
+        "dimensions": {
+          "height": "22cm",
+          "diameter": "5cm"
+        },
+        "weight": "387g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": false,
+          "cold": true
+        },
+        "lifespan": "3 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "Sweden",
+          "warranty": "3 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User29A",
+          "rating": 5,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User29B",
+          "rating": 4,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User29C",
+          "rating": 3,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=ThermaGuardBottle"
+    },
+    {
+      "id": 31,
+      "name": "AquaPure Thermo Bottle",
+      "brand": "AquaPure",
+      "category": "Office",
+      "capacity": "1.5L",
+      "price": 18.1,
+      "originalPrice": 26.38,
+      "discountPercent": 31,
+      "inStock": false,
+      "colorsAvailable": [
+        "White"
+      ],
+      "tags": [
+        "lightweight",
+        "stainless steel"
+      ],
+      "isNew": true,
+      "saleCount": 4150,
+      "ratings": {
+        "average": 3.9,
+        "count": 397
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Camping"
+      ],
+      "details": {
+        "material": "Glass",
+        "dimensions": {
+          "height": "30cm",
+          "diameter": "7cm"
+        },
+        "weight": "249g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": true,
+          "cold": false
+        },
+        "lifespan": "10 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "China",
+          "warranty": "1 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User30A",
+          "rating": 5,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User30B",
+          "rating": 5,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User30C",
+          "rating": 3,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=ThermaGuardBottle"
+    },
+    {
+      "id": 32,
+      "name": "PureSip Stainless Cup",
+      "brand": "PureSip",
+      "category": "Premium",
+      "capacity": "1.5L",
+      "price": 32.99,
+      "originalPrice": 42.58,
+      "discountPercent": 23,
+      "inStock": true,
+      "colorsAvailable": [
+        "Blue",
+        "Orange",
+        "Silver",
+        "Green"
+      ],
+      "tags": [
+        "spill-proof",
+        "lightweight",
+        "eco-friendly"
+      ],
+      "isNew": false,
+      "saleCount": 3914,
+      "ratings": {
+        "average": 4.8,
+        "count": 111
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Camping"
+      ],
+      "details": {
+        "material": "Stainless Steel",
+        "dimensions": {
+          "height": "23cm",
+          "diameter": "10cm"
+        },
+        "weight": "386g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": false,
+          "cold": false
+        },
+        "lifespan": "8 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "China",
+          "warranty": "2 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User31A",
+          "rating": 4,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User31B",
+          "rating": 4,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User31C",
+          "rating": 3,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=EverCoolBottle"
+    },
+    {
+      "id": 33,
+      "name": "ThermaGuard Classic Cup",
+      "brand": "ThermaGuard",
+      "category": "Travel",
+      "capacity": "1L",
+      "price": 14.57,
+      "originalPrice": 19.0,
+      "discountPercent": 23,
+      "inStock": true,
+      "colorsAvailable": [
+        "Silver",
+        "Purple",
+        "Orange"
+      ],
+      "tags": [
+        "leak-proof",
+        "bpa-free",
+        "insulated"
+      ],
+      "isNew": false,
+      "saleCount": 4774,
+      "ratings": {
+        "average": 3.9,
+        "count": 491
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Hiking"
+      ],
+      "details": {
+        "material": "Stainless Steel",
+        "dimensions": {
+          "height": "21cm",
+          "diameter": "6cm"
+        },
+        "weight": "284g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": false,
+          "cold": true
+        },
+        "lifespan": "10 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "Japan",
+          "warranty": "3 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User32A",
+          "rating": 3,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User32B",
+          "rating": 5,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User32C",
+          "rating": 5,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=AquaBottle"
+    },
+    {
+      "id": 34,
+      "name": "EcoBottle Classic Jug",
+      "brand": "EcoBottle",
+      "category": "Eco-Friendly",
+      "capacity": "1.5L",
+      "price": 40.36,
+      "originalPrice": 46.74,
+      "discountPercent": 14,
+      "inStock": false,
+      "colorsAvailable": [
+        "Green",
+        "Orange",
+        "Black"
+      ],
+      "tags": [
+        "eco-friendly",
+        "durable"
+      ],
+      "isNew": true,
+      "saleCount": 1208,
+      "ratings": {
+        "average": 3.5,
+        "count": 247
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Camping",
+        "Travel",
+        "Home"
+      ],
+      "details": {
+        "material": "Aluminum",
+        "dimensions": {
+          "height": "25cm",
+          "diameter": "5cm"
+        },
+        "weight": "433g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": false,
+          "cold": false
+        },
+        "lifespan": "7 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "Germany",
+          "warranty": "2 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User33A",
+          "rating": 4,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User33B",
+          "rating": 3,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User33C",
+          "rating": 5,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=EcoBottle"
+    },
+    {
+      "id": 35,
+      "name": "PureSip Pro Steel",
+      "brand": "PureSip",
+      "category": "Standard",
+      "capacity": "750ml",
+      "price": 34.93,
+      "originalPrice": 49.16,
+      "discountPercent": 29,
+      "inStock": true,
+      "colorsAvailable": [
+        "White",
+        "Silver"
+      ],
+      "tags": [
+        "stainless steel",
+        "eco-friendly"
+      ],
+      "isNew": false,
+      "saleCount": 542,
+      "ratings": {
+        "average": 3.6,
+        "count": 320
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Office",
+        "Travel",
+        "Hiking"
+      ],
+      "details": {
+        "material": "Stainless Steel",
+        "dimensions": {
+          "height": "26cm",
+          "diameter": "10cm"
+        },
+        "weight": "361g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": false,
+          "cold": false
+        },
+        "lifespan": "8 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "Japan",
+          "warranty": "3 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User34A",
+          "rating": 4,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User34B",
+          "rating": 4,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User34C",
+          "rating": 4,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=AquaBottle"
+    },
+    {
+      "id": 36,
+      "name": "BlueWave Stainless Steel",
+      "brand": "BlueWave",
+      "category": "Office",
+      "capacity": "750ml",
+      "price": 23.31,
+      "originalPrice": 26.86,
+      "discountPercent": 13,
+      "inStock": false,
+      "colorsAvailable": [
+        "Black",
+        "Blue"
+      ],
+      "tags": [
+        "insulated",
+        "stainless steel",
+        "lightweight",
+        "bpa-free"
+      ],
+      "isNew": true,
+      "saleCount": 4229,
+      "ratings": {
+        "average": 4.7,
+        "count": 49
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Office",
+        "Camping",
+        "Hiking"
+      ],
+      "details": {
+        "material": "Plastic",
+        "dimensions": {
+          "height": "23cm",
+          "diameter": "7cm"
+        },
+        "weight": "303g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": false,
+          "cold": true
+        },
+        "lifespan": "10 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "Japan",
+          "warranty": "3 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User35A",
+          "rating": 5,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User35B",
+          "rating": 4,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User35C",
+          "rating": 5,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=VitalHydrateBottle"
+    },
+    {
+      "id": 37,
+      "name": "Streamline Thermo Jug",
+      "brand": "Streamline",
+      "category": "Eco-Friendly",
+      "capacity": "750ml",
+      "price": 43.27,
+      "originalPrice": 59.38,
+      "discountPercent": 27,
+      "inStock": true,
+      "colorsAvailable": [
+        "Silver",
+        "Orange"
+      ],
+      "tags": [
+        "lightweight",
+        "bpa-free"
+      ],
+      "isNew": false,
+      "saleCount": 1195,
+      "ratings": {
+        "average": 4.1,
+        "count": 342
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Camping",
+        "Travel"
+      ],
+      "details": {
+        "material": "Aluminum",
+        "dimensions": {
+          "height": "23cm",
+          "diameter": "5cm"
+        },
+        "weight": "488g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": true,
+          "cold": true
+        },
+        "lifespan": "6 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "Germany",
+          "warranty": "2 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User36A",
+          "rating": 4,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User36B",
+          "rating": 5,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User36C",
+          "rating": 5,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=CrystalFlowBottle"
+    },
+    {
+      "id": 38,
+      "name": "AquaPure Classic Cup",
+      "brand": "AquaPure",
+      "category": "Office",
+      "capacity": "1L",
+      "price": 32.64,
+      "originalPrice": 38.89,
+      "discountPercent": 16,
+      "inStock": true,
+      "colorsAvailable": [
+        "Blue",
+        "Yellow",
+        "Green",
+        "Purple"
+      ],
+      "tags": [
+        "lightweight",
+        "spill-proof"
+      ],
+      "isNew": true,
+      "saleCount": 1900,
+      "ratings": {
+        "average": 4.6,
+        "count": 153
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Gym",
+        "Home"
+      ],
+      "details": {
+        "material": "Stainless Steel",
+        "dimensions": {
+          "height": "24cm",
+          "diameter": "8cm"
+        },
+        "weight": "248g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": false,
+          "cold": false
+        },
+        "lifespan": "7 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "China",
+          "warranty": "2 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User37A",
+          "rating": 3,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User37B",
+          "rating": 3,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User37C",
+          "rating": 5,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=ThermaGuardBottle"
+    },
+    {
+      "id": 39,
+      "name": "VitalHydrate Thermo Jug",
+      "brand": "VitalHydrate",
+      "category": "Travel",
+      "capacity": "1.5L",
+      "price": 46.42,
+      "originalPrice": 53.48,
+      "discountPercent": 13,
+      "inStock": true,
+      "colorsAvailable": [
+        "White",
+        "Green"
+      ],
+      "tags": [
+        "durable",
+        "leak-proof"
+      ],
+      "isNew": true,
+      "saleCount": 3551,
+      "ratings": {
+        "average": 4.4,
+        "count": 119
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Gym",
+        "Camping",
+        "Home"
+      ],
+      "details": {
+        "material": "Glass",
+        "dimensions": {
+          "height": "18cm",
+          "diameter": "5cm"
+        },
+        "weight": "308g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": false,
+          "cold": true
+        },
+        "lifespan": "4 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "Germany",
+          "warranty": "2 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User38A",
+          "rating": 4,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User38B",
+          "rating": 4,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User38C",
+          "rating": 3,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=VitalHydrateBottle"
+    },
+    {
+      "id": 40,
+      "name": "ThermaGuard Thermo Bottle",
+      "brand": "ThermaGuard",
+      "category": "Travel",
+      "capacity": "750ml",
+      "price": 33.92,
+      "originalPrice": 38.8,
+      "discountPercent": 13,
+      "inStock": true,
+      "colorsAvailable": [
+        "Blue",
+        "White"
+      ],
+      "tags": [
+        "spill-proof",
+        "lightweight",
+        "stainless steel",
+        "durable"
+      ],
+      "isNew": true,
+      "saleCount": 660,
+      "ratings": {
+        "average": 4.0,
+        "count": 473
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Camping",
+        "Hiking",
+        "Travel"
+      ],
+      "details": {
+        "material": "Plastic",
+        "dimensions": {
+          "height": "28cm",
+          "diameter": "9cm"
+        },
+        "weight": "222g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": true,
+          "cold": true
+        },
+        "lifespan": "7 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "Germany",
+          "warranty": "3 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User39A",
+          "rating": 4,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User39B",
+          "rating": 3,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User39C",
+          "rating": 4,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=ThermaGuardBottle"
+    },
+    {
+      "id": 41,
+      "name": "HydroMax Thermo Jug",
+      "brand": "HydroMax",
+      "category": "Eco-Friendly",
+      "capacity": "500ml",
+      "price": 49.07,
+      "originalPrice": 65.87,
+      "discountPercent": 26,
+      "inStock": true,
+      "colorsAvailable": [
+        "Silver",
+        "White",
+        "Red",
+        "Yellow"
+      ],
+      "tags": [
+        "eco-friendly",
+        "spill-proof"
+      ],
+      "isNew": false,
+      "saleCount": 2084,
+      "ratings": {
+        "average": 3.8,
+        "count": 409
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Gym",
+        "Travel",
+        "Office"
+      ],
+      "details": {
+        "material": "Aluminum",
+        "dimensions": {
+          "height": "17cm",
+          "diameter": "5cm"
+        },
+        "weight": "434g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": false,
+          "cold": false
+        },
+        "lifespan": "7 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "China",
+          "warranty": "1 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User40A",
+          "rating": 3,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User40B",
+          "rating": 3,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User40C",
+          "rating": 3,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=StreamlineBottle"
+    },
+    {
+      "id": 42,
+      "name": "EcoBottle Stainless Bottle",
+      "brand": "EcoBottle",
+      "category": "Eco-Friendly",
+      "capacity": "500ml",
+      "price": 11.7,
+      "originalPrice": 17.53,
+      "discountPercent": 33,
+      "inStock": false,
+      "colorsAvailable": [
+        "White",
+        "Orange",
+        "Black"
+      ],
+      "tags": [
+        "lightweight",
+        "eco-friendly",
+        "leak-proof"
+      ],
+      "isNew": true,
+      "saleCount": 2475,
+      "ratings": {
+        "average": 3.6,
+        "count": 201
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Camping"
+      ],
+      "details": {
+        "material": "Plastic",
+        "dimensions": {
+          "height": "20cm",
+          "diameter": "6cm"
+        },
+        "weight": "459g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": true,
+          "cold": false
+        },
+        "lifespan": "4 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "China",
+          "warranty": "2 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User41A",
+          "rating": 3,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User41B",
+          "rating": 3,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User41C",
+          "rating": 3,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=BlueWaveBottle"
+    },
+    {
+      "id": 43,
+      "name": "EcoBottle Ultra Jug",
+      "brand": "EcoBottle",
+      "category": "Travel",
+      "capacity": "750ml",
+      "price": 21.38,
+      "originalPrice": 23.93,
+      "discountPercent": 11,
+      "inStock": true,
+      "colorsAvailable": [
+        "Silver",
+        "Black",
+        "Yellow",
+        "Orange"
+      ],
+      "tags": [
+        "insulated",
+        "lightweight",
+        "eco-friendly",
+        "durable"
+      ],
+      "isNew": true,
+      "saleCount": 2006,
+      "ratings": {
+        "average": 3.8,
+        "count": 370
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Home",
+        "Camping",
+        "Office"
+      ],
+      "details": {
+        "material": "Plastic",
+        "dimensions": {
+          "height": "25cm",
+          "diameter": "5cm"
+        },
+        "weight": "378g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": false,
+          "cold": true
+        },
+        "lifespan": "9 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "China",
+          "warranty": "3 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User42A",
+          "rating": 5,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User42B",
+          "rating": 4,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User42C",
+          "rating": 5,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=EverCoolBottle"
+    },
+    {
+      "id": 44,
+      "name": "AquaPure Classic Jug",
+      "brand": "AquaPure",
+      "category": "Office",
+      "capacity": "750ml",
+      "price": 14.99,
+      "originalPrice": 19.38,
+      "discountPercent": 23,
+      "inStock": false,
+      "colorsAvailable": [
+        "Yellow",
+        "Red",
+        "Green"
+      ],
+      "tags": [
+        "eco-friendly",
+        "bpa-free",
+        "stainless steel",
+        "durable"
+      ],
+      "isNew": false,
+      "saleCount": 2199,
+      "ratings": {
+        "average": 4.0,
+        "count": 232
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Travel",
+        "Hiking"
+      ],
+      "details": {
+        "material": "Glass",
+        "dimensions": {
+          "height": "21cm",
+          "diameter": "5cm"
+        },
+        "weight": "270g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": true,
+          "cold": true
+        },
+        "lifespan": "6 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "Sweden",
+          "warranty": "2 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User43A",
+          "rating": 5,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User43B",
+          "rating": 3,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User43C",
+          "rating": 4,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=AquaBottle"
+    },
+    {
+      "id": 45,
+      "name": "BlueWave Pro Bottle",
+      "brand": "BlueWave",
+      "category": "Eco-Friendly",
+      "capacity": "500ml",
+      "price": 37.2,
+      "originalPrice": 48.21,
+      "discountPercent": 23,
+      "inStock": true,
+      "colorsAvailable": [
+        "Green",
+        "Silver",
+        "Purple",
+        "Yellow"
+      ],
+      "tags": [
+        "spill-proof",
+        "lightweight"
+      ],
+      "isNew": true,
+      "saleCount": 4432,
+      "ratings": {
+        "average": 4.2,
+        "count": 432
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Camping",
+        "Hiking"
+      ],
+      "details": {
+        "material": "Stainless Steel",
+        "dimensions": {
+          "height": "18cm",
+          "diameter": "8cm"
+        },
+        "weight": "359g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": true,
+          "cold": true
+        },
+        "lifespan": "6 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "Japan",
+          "warranty": "3 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User44A",
+          "rating": 3,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User44B",
+          "rating": 3,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User44C",
+          "rating": 4,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=ThermaGuardBottle"
+    },
+    {
+      "id": 46,
+      "name": "EverCool Ultra Bottle",
+      "brand": "EverCool",
+      "category": "Travel",
+      "capacity": "1.5L",
+      "price": 48.61,
+      "originalPrice": 56.18,
+      "discountPercent": 13,
+      "inStock": false,
+      "colorsAvailable": [
+        "White",
+        "Blue",
+        "Black",
+        "Yellow"
+      ],
+      "tags": [
+        "bpa-free",
+        "spill-proof",
+        "leak-proof",
+        "lightweight"
+      ],
+      "isNew": true,
+      "saleCount": 4607,
+      "ratings": {
+        "average": 4.7,
+        "count": 245
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Hiking",
+        "Travel"
+      ],
+      "details": {
+        "material": "Plastic",
+        "dimensions": {
+          "height": "18cm",
+          "diameter": "10cm"
+        },
+        "weight": "350g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": true,
+          "cold": false
+        },
+        "lifespan": "8 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "Sweden",
+          "warranty": "1 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User45A",
+          "rating": 5,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User45B",
+          "rating": 4,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User45C",
+          "rating": 4,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=HydroBottle"
+    },
+    {
+      "id": 47,
+      "name": "CrystalFlow Pro Steel",
+      "brand": "CrystalFlow",
+      "category": "Eco-Friendly",
+      "capacity": "750ml",
+      "price": 25.46,
+      "originalPrice": 35.98,
+      "discountPercent": 29,
+      "inStock": true,
+      "colorsAvailable": [
+        "Black"
+      ],
+      "tags": [
+        "eco-friendly",
+        "bpa-free",
+        "lightweight",
+        "spill-proof"
+      ],
+      "isNew": true,
+      "saleCount": 4463,
+      "ratings": {
+        "average": 3.7,
+        "count": 239
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Home",
+        "Travel"
+      ],
+      "details": {
+        "material": "Plastic",
+        "dimensions": {
+          "height": "26cm",
+          "diameter": "5cm"
+        },
+        "weight": "322g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": true,
+          "cold": false
+        },
+        "lifespan": "4 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "Sweden",
+          "warranty": "3 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User46A",
+          "rating": 5,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User46B",
+          "rating": 4,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User46C",
+          "rating": 5,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=ThermaGuardBottle"
+    },
+    {
+      "id": 48,
+      "name": "EcoBottle Pro Steel",
+      "brand": "EcoBottle",
+      "category": "Travel",
+      "capacity": "500ml",
+      "price": 32.9,
+      "originalPrice": 42.87,
+      "discountPercent": 23,
+      "inStock": true,
+      "colorsAvailable": [
+        "Orange",
+        "Black"
+      ],
+      "tags": [
+        "bpa-free",
+        "insulated"
+      ],
+      "isNew": false,
+      "saleCount": 248,
+      "ratings": {
+        "average": 4.9,
+        "count": 339
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Travel",
+        "Gym"
+      ],
+      "details": {
+        "material": "Aluminum",
+        "dimensions": {
+          "height": "20cm",
+          "diameter": "9cm"
+        },
+        "weight": "267g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": true,
+          "cold": false
+        },
+        "lifespan": "7 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "Sweden",
+          "warranty": "3 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User47A",
+          "rating": 3,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User47B",
+          "rating": 3,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User47C",
+          "rating": 3,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=EverCoolBottle"
+    },
+    {
+      "id": 49,
+      "name": "VitalHydrate Stainless Steel",
+      "brand": "VitalHydrate",
+      "category": "Premium",
+      "capacity": "500ml",
+      "price": 43.55,
+      "originalPrice": 50.33,
+      "discountPercent": 13,
+      "inStock": true,
+      "colorsAvailable": [
+        "Yellow",
+        "Purple",
+        "Silver"
+      ],
+      "tags": [
+        "lightweight",
+        "stainless steel",
+        "insulated",
+        "durable"
+      ],
+      "isNew": true,
+      "saleCount": 831,
+      "ratings": {
+        "average": 4.8,
+        "count": 178
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Office",
+        "Home"
+      ],
+      "details": {
+        "material": "Plastic",
+        "dimensions": {
+          "height": "23cm",
+          "diameter": "5cm"
+        },
+        "weight": "358g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": false,
+          "cold": false
+        },
+        "lifespan": "5 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "China",
+          "warranty": "1 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User48A",
+          "rating": 3,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User48B",
+          "rating": 4,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User48C",
+          "rating": 4,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=EcoBottle"
+    },
+    {
+      "id": 50,
+      "name": "HydroMax Thermo Jug",
+      "brand": "HydroMax",
+      "category": "Premium",
+      "capacity": "1L",
+      "price": 42.76,
+      "originalPrice": 59.64,
+      "discountPercent": 28,
+      "inStock": true,
+      "colorsAvailable": [
+        "White"
+      ],
+      "tags": [
+        "eco-friendly",
+        "stainless steel"
+      ],
+      "isNew": false,
+      "saleCount": 4407,
+      "ratings": {
+        "average": 3.9,
+        "count": 22
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Travel",
+        "Hiking",
+        "Camping"
+      ],
+      "details": {
+        "material": "Stainless Steel",
+        "dimensions": {
+          "height": "21cm",
+          "diameter": "9cm"
+        },
+        "weight": "344g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": false,
+          "cold": false
+        },
+        "lifespan": "7 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "China",
+          "warranty": "3 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User49A",
+          "rating": 3,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User49B",
+          "rating": 3,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User49C",
+          "rating": 5,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=EverCoolBottle"
+    },
+    {
+      "id": 51,
+      "name": "CrystalFlow Thermo Jug",
+      "brand": "CrystalFlow",
+      "category": "Sport",
+      "capacity": "500ml",
+      "price": 12.39,
+      "originalPrice": 18.36,
+      "discountPercent": 33,
+      "inStock": true,
+      "colorsAvailable": [
+        "Red",
+        "Purple"
+      ],
+      "tags": [
+        "bpa-free",
+        "eco-friendly"
+      ],
+      "isNew": false,
+      "saleCount": 754,
+      "ratings": {
+        "average": 4.5,
+        "count": 80
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Camping",
+        "Office"
+      ],
+      "details": {
+        "material": "Stainless Steel",
+        "dimensions": {
+          "height": "30cm",
+          "diameter": "10cm"
+        },
+        "weight": "252g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": false,
+          "cold": false
+        },
+        "lifespan": "8 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "China",
+          "warranty": "1 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User50A",
+          "rating": 4,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User50B",
+          "rating": 3,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User50C",
+          "rating": 3,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=BlueWaveBottle"
+    },
+    {
+      "id": 52,
+      "name": "AquaPure Thermo Cup",
+      "brand": "AquaPure",
+      "category": "Eco-Friendly",
+      "capacity": "750ml",
+      "price": 29.32,
+      "originalPrice": 39.96,
+      "discountPercent": 27,
+      "inStock": true,
+      "colorsAvailable": [
+        "Black",
+        "Orange",
+        "Green",
+        "Red"
+      ],
+      "tags": [
+        "stainless steel",
+        "insulated",
+        "eco-friendly"
+      ],
+      "isNew": true,
+      "saleCount": 4327,
+      "ratings": {
+        "average": 4.7,
+        "count": 249
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Hiking",
+        "Office",
+        "Camping"
+      ],
+      "details": {
+        "material": "Aluminum",
+        "dimensions": {
+          "height": "18cm",
+          "diameter": "8cm"
+        },
+        "weight": "451g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": false,
+          "cold": false
+        },
+        "lifespan": "8 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "Sweden",
+          "warranty": "2 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User51A",
+          "rating": 4,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User51B",
+          "rating": 3,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User51C",
+          "rating": 4,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=ThermaGuardBottle"
+    },
+    {
+      "id": 53,
+      "name": "HydroMax Stainless Steel",
+      "brand": "HydroMax",
+      "category": "Travel",
+      "capacity": "750ml",
+      "price": 20.39,
+      "originalPrice": 27.1,
+      "discountPercent": 25,
+      "inStock": false,
+      "colorsAvailable": [
+        "Yellow",
+        "Blue",
+        "White",
+        "Orange"
+      ],
+      "tags": [
+        "durable",
+        "insulated",
+        "lightweight"
+      ],
+      "isNew": true,
+      "saleCount": 3408,
+      "ratings": {
+        "average": 4.0,
+        "count": 315
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Office",
+        "Home"
+      ],
+      "details": {
+        "material": "Plastic",
+        "dimensions": {
+          "height": "21cm",
+          "diameter": "6cm"
+        },
+        "weight": "295g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": false,
+          "cold": false
+        },
+        "lifespan": "6 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "Sweden",
+          "warranty": "2 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User52A",
+          "rating": 3,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User52B",
+          "rating": 4,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User52C",
+          "rating": 3,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=PureSipBottle"
+    },
+    {
+      "id": 54,
+      "name": "PureSip Stainless Steel",
+      "brand": "PureSip",
+      "category": "Travel",
+      "capacity": "750ml",
+      "price": 21.84,
+      "originalPrice": 26.2,
+      "discountPercent": 17,
+      "inStock": true,
+      "colorsAvailable": [
+        "Green",
+        "Blue",
+        "Red",
+        "Yellow"
+      ],
+      "tags": [
+        "eco-friendly",
+        "durable",
+        "bpa-free",
+        "lightweight"
+      ],
+      "isNew": false,
+      "saleCount": 4942,
+      "ratings": {
+        "average": 3.7,
+        "count": 77
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Hiking"
+      ],
+      "details": {
+        "material": "Aluminum",
+        "dimensions": {
+          "height": "20cm",
+          "diameter": "9cm"
+        },
+        "weight": "431g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": true,
+          "cold": true
+        },
+        "lifespan": "5 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "Germany",
+          "warranty": "3 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User53A",
+          "rating": 3,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User53B",
+          "rating": 3,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User53C",
+          "rating": 4,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=HydroBottle"
+    },
+    {
+      "id": 55,
+      "name": "AquaPure Classic Cup",
+      "brand": "AquaPure",
+      "category": "Office",
+      "capacity": "500ml",
+      "price": 44.58,
+      "originalPrice": 64.53,
+      "discountPercent": 31,
+      "inStock": false,
+      "colorsAvailable": [
+        "Yellow",
+        "Green",
+        "Silver"
+      ],
+      "tags": [
+        "stainless steel",
+        "lightweight",
+        "bpa-free"
+      ],
+      "isNew": false,
+      "saleCount": 3527,
+      "ratings": {
+        "average": 4.8,
+        "count": 499
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Gym",
+        "Camping",
+        "Travel"
+      ],
+      "details": {
+        "material": "Aluminum",
+        "dimensions": {
+          "height": "28cm",
+          "diameter": "7cm"
+        },
+        "weight": "211g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": true,
+          "cold": false
+        },
+        "lifespan": "3 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "Sweden",
+          "warranty": "1 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User54A",
+          "rating": 4,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User54B",
+          "rating": 4,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User54C",
+          "rating": 5,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=EcoBottle"
+    },
+    {
+      "id": 56,
+      "name": "BlueWave Classic Cup",
+      "brand": "BlueWave",
+      "category": "Standard",
+      "capacity": "750ml",
+      "price": 38.43,
+      "originalPrice": 42.71,
+      "discountPercent": 10,
+      "inStock": true,
+      "colorsAvailable": [
+        "Red"
+      ],
+      "tags": [
+        "stainless steel",
+        "lightweight",
+        "eco-friendly"
+      ],
+      "isNew": true,
+      "saleCount": 4984,
+      "ratings": {
+        "average": 3.9,
+        "count": 398
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Home",
+        "Gym"
+      ],
+      "details": {
+        "material": "Plastic",
+        "dimensions": {
+          "height": "16cm",
+          "diameter": "7cm"
+        },
+        "weight": "495g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": true,
+          "cold": true
+        },
+        "lifespan": "8 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "Sweden",
+          "warranty": "2 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User55A",
+          "rating": 5,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User55B",
+          "rating": 3,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User55C",
+          "rating": 5,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=AquaBottle"
+    },
+    {
+      "id": 57,
+      "name": "BlueWave Classic Jug",
+      "brand": "BlueWave",
+      "category": "Standard",
+      "capacity": "1L",
+      "price": 14.58,
+      "originalPrice": 16.81,
+      "discountPercent": 13,
+      "inStock": true,
+      "colorsAvailable": [
+        "Yellow",
+        "Blue",
+        "White",
+        "Green"
+      ],
+      "tags": [
+        "lightweight",
+        "durable",
+        "insulated"
+      ],
+      "isNew": false,
+      "saleCount": 2726,
+      "ratings": {
+        "average": 4.7,
+        "count": 129
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Gym",
+        "Home",
+        "Travel"
+      ],
+      "details": {
+        "material": "Plastic",
+        "dimensions": {
+          "height": "23cm",
+          "diameter": "5cm"
+        },
+        "weight": "497g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": false,
+          "cold": false
+        },
+        "lifespan": "7 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "China",
+          "warranty": "3 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User56A",
+          "rating": 5,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User56B",
+          "rating": 5,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User56C",
+          "rating": 5,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=BlueWaveBottle"
+    },
+    {
+      "id": 58,
+      "name": "HydroMax Classic Jug",
+      "brand": "HydroMax",
+      "category": "Eco-Friendly",
+      "capacity": "750ml",
+      "price": 17.85,
+      "originalPrice": 22.93,
+      "discountPercent": 22,
+      "inStock": false,
+      "colorsAvailable": [
+        "Silver",
+        "Orange",
+        "Purple",
+        "Red"
+      ],
+      "tags": [
+        "lightweight",
+        "eco-friendly"
+      ],
+      "isNew": true,
+      "saleCount": 737,
+      "ratings": {
+        "average": 4.1,
+        "count": 386
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Office",
+        "Gym",
+        "Travel"
+      ],
+      "details": {
+        "material": "Plastic",
+        "dimensions": {
+          "height": "15cm",
+          "diameter": "5cm"
+        },
+        "weight": "342g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": true,
+          "cold": true
+        },
+        "lifespan": "6 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "Sweden",
+          "warranty": "1 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User57A",
+          "rating": 3,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User57B",
+          "rating": 4,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User57C",
+          "rating": 5,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=EverCoolBottle"
+    },
+    {
+      "id": 59,
+      "name": "BlueWave Pro Bottle",
+      "brand": "BlueWave",
+      "category": "Office",
+      "capacity": "750ml",
+      "price": 24.71,
+      "originalPrice": 36.76,
+      "discountPercent": 33,
+      "inStock": true,
+      "colorsAvailable": [
+        "Blue",
+        "Orange",
+        "Yellow",
+        "White"
+      ],
+      "tags": [
+        "insulated",
+        "spill-proof",
+        "leak-proof",
+        "bpa-free"
+      ],
+      "isNew": false,
+      "saleCount": 2320,
+      "ratings": {
+        "average": 3.7,
+        "count": 293
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Home",
+        "Travel",
+        "Camping"
+      ],
+      "details": {
+        "material": "Glass",
+        "dimensions": {
+          "height": "16cm",
+          "diameter": "8cm"
+        },
+        "weight": "220g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": false,
+          "cold": true
+        },
+        "lifespan": "7 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "Sweden",
+          "warranty": "2 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User58A",
+          "rating": 4,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User58B",
+          "rating": 4,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User58C",
+          "rating": 3,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=BlueWaveBottle"
+    },
+    {
+      "id": 60,
+      "name": "Streamline Classic Steel",
+      "brand": "Streamline",
+      "category": "Standard",
+      "capacity": "500ml",
+      "price": 40.32,
+      "originalPrice": 55.05,
+      "discountPercent": 27,
+      "inStock": true,
+      "colorsAvailable": [
+        "Purple",
+        "Green",
+        "Blue"
+      ],
+      "tags": [
+        "durable",
+        "bpa-free",
+        "spill-proof"
+      ],
+      "isNew": false,
+      "saleCount": 1264,
+      "ratings": {
+        "average": 3.5,
+        "count": 265
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Office",
+        "Travel",
+        "Gym"
+      ],
+      "details": {
+        "material": "Glass",
+        "dimensions": {
+          "height": "22cm",
+          "diameter": "9cm"
+        },
+        "weight": "326g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": false,
+          "cold": false
+        },
+        "lifespan": "4 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "Germany",
+          "warranty": "2 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User59A",
+          "rating": 5,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User59B",
+          "rating": 4,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User59C",
+          "rating": 5,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=ThermaGuardBottle"
+    },
+    {
+      "id": 61,
+      "name": "VitalHydrate Pro Bottle",
+      "brand": "VitalHydrate",
+      "category": "Travel",
+      "capacity": "500ml",
+      "price": 18.74,
+      "originalPrice": 27.28,
+      "discountPercent": 31,
+      "inStock": true,
+      "colorsAvailable": [
+        "Orange",
+        "Green",
+        "Purple"
+      ],
+      "tags": [
+        "lightweight",
+        "eco-friendly"
+      ],
+      "isNew": true,
+      "saleCount": 855,
+      "ratings": {
+        "average": 4.2,
+        "count": 488
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Office"
+      ],
+      "details": {
+        "material": "Glass",
+        "dimensions": {
+          "height": "19cm",
+          "diameter": "5cm"
+        },
+        "weight": "436g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": true,
+          "cold": true
+        },
+        "lifespan": "8 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "Sweden",
+          "warranty": "1 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User60A",
+          "rating": 3,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User60B",
+          "rating": 3,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User60C",
+          "rating": 5,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=AquaBottle"
+    },
+    {
+      "id": 62,
+      "name": "EcoBottle Pro Jug",
+      "brand": "EcoBottle",
+      "category": "Travel",
+      "capacity": "500ml",
+      "price": 12.37,
+      "originalPrice": 17.55,
+      "discountPercent": 30,
+      "inStock": true,
+      "colorsAvailable": [
+        "Silver",
+        "Blue",
+        "Purple"
+      ],
+      "tags": [
+        "eco-friendly",
+        "spill-proof",
+        "insulated",
+        "leak-proof"
+      ],
+      "isNew": true,
+      "saleCount": 3183,
+      "ratings": {
+        "average": 4.1,
+        "count": 111
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Camping",
+        "Office",
+        "Travel"
+      ],
+      "details": {
+        "material": "Glass",
+        "dimensions": {
+          "height": "27cm",
+          "diameter": "10cm"
+        },
+        "weight": "425g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": true,
+          "cold": true
+        },
+        "lifespan": "6 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "Japan",
+          "warranty": "2 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User61A",
+          "rating": 4,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User61B",
+          "rating": 4,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User61C",
+          "rating": 4,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=ThermaGuardBottle"
+    },
+    {
+      "id": 63,
+      "name": "PureSip Ultra Steel",
+      "brand": "PureSip",
+      "category": "Standard",
+      "capacity": "500ml",
+      "price": 30.64,
+      "originalPrice": 37.55,
+      "discountPercent": 18,
+      "inStock": false,
+      "colorsAvailable": [
+        "Blue",
+        "Black",
+        "White"
+      ],
+      "tags": [
+        "bpa-free",
+        "eco-friendly",
+        "spill-proof"
+      ],
+      "isNew": true,
+      "saleCount": 4813,
+      "ratings": {
+        "average": 4.8,
+        "count": 416
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Travel",
+        "Hiking",
+        "Gym"
+      ],
+      "details": {
+        "material": "Glass",
+        "dimensions": {
+          "height": "19cm",
+          "diameter": "7cm"
+        },
+        "weight": "416g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": false,
+          "cold": true
+        },
+        "lifespan": "10 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "Sweden",
+          "warranty": "2 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User62A",
+          "rating": 4,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User62B",
+          "rating": 3,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User62C",
+          "rating": 3,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=AquaBottle"
+    },
+    {
+      "id": 64,
+      "name": "AquaPure Stainless Steel",
+      "brand": "AquaPure",
+      "category": "Travel",
+      "capacity": "750ml",
+      "price": 10.16,
+      "originalPrice": 11.72,
+      "discountPercent": 13,
+      "inStock": true,
+      "colorsAvailable": [
+        "Green",
+        "Purple",
+        "Orange",
+        "Black"
+      ],
+      "tags": [
+        "leak-proof",
+        "lightweight"
+      ],
+      "isNew": true,
+      "saleCount": 783,
+      "ratings": {
+        "average": 3.5,
+        "count": 414
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Hiking",
+        "Camping",
+        "Office"
+      ],
+      "details": {
+        "material": "Stainless Steel",
+        "dimensions": {
+          "height": "29cm",
+          "diameter": "5cm"
+        },
+        "weight": "447g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": false,
+          "cold": true
+        },
+        "lifespan": "8 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "Germany",
+          "warranty": "2 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User63A",
+          "rating": 4,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User63B",
+          "rating": 4,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User63C",
+          "rating": 5,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=HydroBottle"
+    },
+    {
+      "id": 65,
+      "name": "VitalHydrate Thermo Steel",
+      "brand": "VitalHydrate",
+      "category": "Premium",
+      "capacity": "1L",
+      "price": 18.17,
+      "originalPrice": 25.93,
+      "discountPercent": 30,
+      "inStock": false,
+      "colorsAvailable": [
+        "Purple"
+      ],
+      "tags": [
+        "lightweight",
+        "leak-proof"
+      ],
+      "isNew": true,
+      "saleCount": 580,
+      "ratings": {
+        "average": 3.8,
+        "count": 468
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Travel",
+        "Gym"
+      ],
+      "details": {
+        "material": "Plastic",
+        "dimensions": {
+          "height": "23cm",
+          "diameter": "9cm"
+        },
+        "weight": "454g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": true,
+          "cold": true
+        },
+        "lifespan": "5 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "China",
+          "warranty": "2 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User64A",
+          "rating": 5,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User64B",
+          "rating": 3,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User64C",
+          "rating": 4,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=PureSipBottle"
+    },
+    {
+      "id": 66,
+      "name": "ThermaGuard Stainless Cup",
+      "brand": "ThermaGuard",
+      "category": "Sport",
+      "capacity": "500ml",
+      "price": 16.11,
+      "originalPrice": 23.22,
+      "discountPercent": 31,
+      "inStock": false,
+      "colorsAvailable": [
+        "Blue",
+        "Red",
+        "Yellow"
+      ],
+      "tags": [
+        "eco-friendly",
+        "stainless steel"
+      ],
+      "isNew": true,
+      "saleCount": 1378,
+      "ratings": {
+        "average": 4.1,
+        "count": 28
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Home",
+        "Travel"
+      ],
+      "details": {
+        "material": "Stainless Steel",
+        "dimensions": {
+          "height": "25cm",
+          "diameter": "6cm"
+        },
+        "weight": "338g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": false,
+          "cold": false
+        },
+        "lifespan": "7 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "Japan",
+          "warranty": "3 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User65A",
+          "rating": 3,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User65B",
+          "rating": 4,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User65C",
+          "rating": 4,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=VitalHydrateBottle"
+    },
+    {
+      "id": 67,
+      "name": "PureSip Ultra Bottle",
+      "brand": "PureSip",
+      "category": "Travel",
+      "capacity": "1L",
+      "price": 47.83,
+      "originalPrice": 70.84,
+      "discountPercent": 32,
+      "inStock": true,
+      "colorsAvailable": [
+        "White",
+        "Purple"
+      ],
+      "tags": [
+        "leak-proof",
+        "stainless steel",
+        "spill-proof",
+        "durable"
+      ],
+      "isNew": false,
+      "saleCount": 3449,
+      "ratings": {
+        "average": 3.7,
+        "count": 195
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Office",
+        "Camping"
+      ],
+      "details": {
+        "material": "Aluminum",
+        "dimensions": {
+          "height": "22cm",
+          "diameter": "5cm"
+        },
+        "weight": "223g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": true,
+          "cold": false
+        },
+        "lifespan": "3 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "Germany",
+          "warranty": "1 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User66A",
+          "rating": 5,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User66B",
+          "rating": 5,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User66C",
+          "rating": 4,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=AquaBottle"
+    },
+    {
+      "id": 68,
+      "name": "PureSip Stainless Bottle",
+      "brand": "PureSip",
+      "category": "Sport",
+      "capacity": "1L",
+      "price": 20.34,
+      "originalPrice": 23.53,
+      "discountPercent": 14,
+      "inStock": false,
+      "colorsAvailable": [
+        "Silver",
+        "Red"
+      ],
+      "tags": [
+        "bpa-free",
+        "leak-proof"
+      ],
+      "isNew": true,
+      "saleCount": 170,
+      "ratings": {
+        "average": 4.2,
+        "count": 314
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Travel",
+        "Camping"
+      ],
+      "details": {
+        "material": "Aluminum",
+        "dimensions": {
+          "height": "17cm",
+          "diameter": "6cm"
+        },
+        "weight": "306g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": false,
+          "cold": true
+        },
+        "lifespan": "9 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "Japan",
+          "warranty": "1 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User67A",
+          "rating": 3,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User67B",
+          "rating": 5,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User67C",
+          "rating": 4,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=ThermaGuardBottle"
+    },
+    {
+      "id": 69,
+      "name": "PureSip Ultra Bottle",
+      "brand": "PureSip",
+      "category": "Standard",
+      "capacity": "1L",
+      "price": 21.37,
+      "originalPrice": 30.97,
+      "discountPercent": 31,
+      "inStock": true,
+      "colorsAvailable": [
+        "Black",
+        "Orange",
+        "Purple"
+      ],
+      "tags": [
+        "lightweight",
+        "leak-proof"
+      ],
+      "isNew": true,
+      "saleCount": 2316,
+      "ratings": {
+        "average": 3.7,
+        "count": 235
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Gym",
+        "Travel"
+      ],
+      "details": {
+        "material": "Stainless Steel",
+        "dimensions": {
+          "height": "26cm",
+          "diameter": "5cm"
+        },
+        "weight": "262g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": true,
+          "cold": false
+        },
+        "lifespan": "9 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "China",
+          "warranty": "2 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User68A",
+          "rating": 5,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User68B",
+          "rating": 5,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User68C",
+          "rating": 3,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=HydroBottle"
+    },
+    {
+      "id": 70,
+      "name": "VitalHydrate Pro Steel",
+      "brand": "VitalHydrate",
+      "category": "Office",
+      "capacity": "500ml",
+      "price": 36.24,
+      "originalPrice": 45.0,
+      "discountPercent": 19,
+      "inStock": true,
+      "colorsAvailable": [
+        "Blue"
+      ],
+      "tags": [
+        "spill-proof",
+        "eco-friendly",
+        "durable",
+        "lightweight"
+      ],
+      "isNew": false,
+      "saleCount": 2507,
+      "ratings": {
+        "average": 4.2,
+        "count": 66
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Travel",
+        "Office",
+        "Hiking"
+      ],
+      "details": {
+        "material": "Plastic",
+        "dimensions": {
+          "height": "27cm",
+          "diameter": "6cm"
+        },
+        "weight": "340g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": true,
+          "cold": true
+        },
+        "lifespan": "5 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "China",
+          "warranty": "2 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User69A",
+          "rating": 3,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User69B",
+          "rating": 3,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User69C",
+          "rating": 3,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=HydroBottle"
+    },
+    {
+      "id": 71,
+      "name": "EcoBottle Classic Jug",
+      "brand": "EcoBottle",
+      "category": "Travel",
+      "capacity": "500ml",
+      "price": 16.71,
+      "originalPrice": 21.17,
+      "discountPercent": 21,
+      "inStock": true,
+      "colorsAvailable": [
+        "Red",
+        "Silver"
+      ],
+      "tags": [
+        "bpa-free",
+        "stainless steel"
+      ],
+      "isNew": true,
+      "saleCount": 3351,
+      "ratings": {
+        "average": 3.8,
+        "count": 361
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Hiking",
+        "Office"
+      ],
+      "details": {
+        "material": "Stainless Steel",
+        "dimensions": {
+          "height": "26cm",
+          "diameter": "10cm"
+        },
+        "weight": "271g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": false,
+          "cold": false
+        },
+        "lifespan": "6 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "Germany",
+          "warranty": "1 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User70A",
+          "rating": 5,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User70B",
+          "rating": 4,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User70C",
+          "rating": 3,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=HydroBottle"
+    },
+    {
+      "id": 72,
+      "name": "AquaPure Pro Bottle",
+      "brand": "AquaPure",
+      "category": "Premium",
+      "capacity": "500ml",
+      "price": 19.79,
+      "originalPrice": 24.47,
+      "discountPercent": 19,
+      "inStock": true,
+      "colorsAvailable": [
+        "Blue",
+        "Green",
+        "Yellow"
+      ],
+      "tags": [
+        "lightweight",
+        "spill-proof",
+        "durable",
+        "insulated"
+      ],
+      "isNew": false,
+      "saleCount": 1901,
+      "ratings": {
+        "average": 3.5,
+        "count": 34
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Hiking",
+        "Office",
+        "Home"
+      ],
+      "details": {
+        "material": "Glass",
+        "dimensions": {
+          "height": "27cm",
+          "diameter": "10cm"
+        },
+        "weight": "322g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": true,
+          "cold": true
+        },
+        "lifespan": "8 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "USA",
+          "warranty": "3 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User71A",
+          "rating": 3,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User71B",
+          "rating": 3,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User71C",
+          "rating": 5,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=VitalHydrateBottle"
+    },
+    {
+      "id": 73,
+      "name": "VitalHydrate Stainless Cup",
+      "brand": "VitalHydrate",
+      "category": "Standard",
+      "capacity": "500ml",
+      "price": 22.91,
+      "originalPrice": 30.15,
+      "discountPercent": 24,
+      "inStock": true,
+      "colorsAvailable": [
+        "Purple"
+      ],
+      "tags": [
+        "bpa-free",
+        "insulated",
+        "lightweight"
+      ],
+      "isNew": false,
+      "saleCount": 2906,
+      "ratings": {
+        "average": 4.0,
+        "count": 385
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Travel"
+      ],
+      "details": {
+        "material": "Plastic",
+        "dimensions": {
+          "height": "26cm",
+          "diameter": "6cm"
+        },
+        "weight": "464g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": false,
+          "cold": false
+        },
+        "lifespan": "3 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "Japan",
+          "warranty": "3 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User72A",
+          "rating": 3,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User72B",
+          "rating": 5,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User72C",
+          "rating": 4,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=EcoBottle"
+    },
+    {
+      "id": 74,
+      "name": "CrystalFlow Ultra Bottle",
+      "brand": "CrystalFlow",
+      "category": "Standard",
+      "capacity": "500ml",
+      "price": 30.56,
+      "originalPrice": 45.63,
+      "discountPercent": 33,
+      "inStock": true,
+      "colorsAvailable": [
+        "Silver",
+        "Black",
+        "Green",
+        "Orange"
+      ],
+      "tags": [
+        "durable",
+        "lightweight"
+      ],
+      "isNew": false,
+      "saleCount": 2441,
+      "ratings": {
+        "average": 4.6,
+        "count": 276
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Office",
+        "Camping",
+        "Gym"
+      ],
+      "details": {
+        "material": "Stainless Steel",
+        "dimensions": {
+          "height": "20cm",
+          "diameter": "6cm"
+        },
+        "weight": "405g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": true,
+          "cold": false
+        },
+        "lifespan": "6 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "Japan",
+          "warranty": "2 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User73A",
+          "rating": 5,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User73B",
+          "rating": 4,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User73C",
+          "rating": 3,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=ThermaGuardBottle"
+    },
+    {
+      "id": 75,
+      "name": "BlueWave Classic Jug",
+      "brand": "BlueWave",
+      "category": "Office",
+      "capacity": "500ml",
+      "price": 10.47,
+      "originalPrice": 12.25,
+      "discountPercent": 15,
+      "inStock": false,
+      "colorsAvailable": [
+        "Green",
+        "Orange",
+        "Black",
+        "Blue"
+      ],
+      "tags": [
+        "spill-proof",
+        "leak-proof",
+        "bpa-free"
+      ],
+      "isNew": false,
+      "saleCount": 3054,
+      "ratings": {
+        "average": 4.7,
+        "count": 345
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Gym"
+      ],
+      "details": {
+        "material": "Plastic",
+        "dimensions": {
+          "height": "19cm",
+          "diameter": "9cm"
+        },
+        "weight": "241g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": true,
+          "cold": false
+        },
+        "lifespan": "9 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "USA",
+          "warranty": "2 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User74A",
+          "rating": 4,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User74B",
+          "rating": 3,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User74C",
+          "rating": 5,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=EverCoolBottle"
+    },
+    {
+      "id": 76,
+      "name": "EverCool Classic Steel",
+      "brand": "EverCool",
+      "category": "Premium",
+      "capacity": "500ml",
+      "price": 15.59,
+      "originalPrice": 17.81,
+      "discountPercent": 12,
+      "inStock": true,
+      "colorsAvailable": [
+        "Purple"
+      ],
+      "tags": [
+        "durable",
+        "leak-proof",
+        "insulated"
+      ],
+      "isNew": false,
+      "saleCount": 211,
+      "ratings": {
+        "average": 4.4,
+        "count": 183
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Gym",
+        "Office"
+      ],
+      "details": {
+        "material": "Aluminum",
+        "dimensions": {
+          "height": "16cm",
+          "diameter": "8cm"
+        },
+        "weight": "210g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": false,
+          "cold": true
+        },
+        "lifespan": "7 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "Germany",
+          "warranty": "2 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User75A",
+          "rating": 3,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User75B",
+          "rating": 5,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User75C",
+          "rating": 5,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=VitalHydrateBottle"
+    },
+    {
+      "id": 77,
+      "name": "PureSip Stainless Bottle",
+      "brand": "PureSip",
+      "category": "Travel",
+      "capacity": "1.5L",
+      "price": 26.64,
+      "originalPrice": 35.47,
+      "discountPercent": 25,
+      "inStock": false,
+      "colorsAvailable": [
+        "White"
+      ],
+      "tags": [
+        "bpa-free",
+        "spill-proof"
+      ],
+      "isNew": true,
+      "saleCount": 4129,
+      "ratings": {
+        "average": 4.2,
+        "count": 331
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Office",
+        "Camping"
+      ],
+      "details": {
+        "material": "Stainless Steel",
+        "dimensions": {
+          "height": "19cm",
+          "diameter": "7cm"
+        },
+        "weight": "500g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": false,
+          "cold": false
+        },
+        "lifespan": "8 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "Sweden",
+          "warranty": "1 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User76A",
+          "rating": 5,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User76B",
+          "rating": 4,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User76C",
+          "rating": 5,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=EverCoolBottle"
+    },
+    {
+      "id": 78,
+      "name": "Streamline Thermo Jug",
+      "brand": "Streamline",
+      "category": "Standard",
+      "capacity": "500ml",
+      "price": 47.12,
+      "originalPrice": 69.89,
+      "discountPercent": 33,
+      "inStock": true,
+      "colorsAvailable": [
+        "Yellow",
+        "Black",
+        "Red",
+        "White"
+      ],
+      "tags": [
+        "stainless steel",
+        "durable"
+      ],
+      "isNew": false,
+      "saleCount": 3602,
+      "ratings": {
+        "average": 4.4,
+        "count": 93
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Hiking"
+      ],
+      "details": {
+        "material": "Plastic",
+        "dimensions": {
+          "height": "23cm",
+          "diameter": "9cm"
+        },
+        "weight": "383g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": true,
+          "cold": false
+        },
+        "lifespan": "5 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "China",
+          "warranty": "2 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User77A",
+          "rating": 3,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User77B",
+          "rating": 3,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User77C",
+          "rating": 4,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=HydroBottle"
+    },
+    {
+      "id": 79,
+      "name": "HydroMax Pro Bottle",
+      "brand": "HydroMax",
+      "category": "Standard",
+      "capacity": "1L",
+      "price": 45.81,
+      "originalPrice": 68.65,
+      "discountPercent": 33,
+      "inStock": true,
+      "colorsAvailable": [
+        "Blue",
+        "Red"
+      ],
+      "tags": [
+        "leak-proof",
+        "eco-friendly",
+        "stainless steel",
+        "durable"
+      ],
+      "isNew": false,
+      "saleCount": 539,
+      "ratings": {
+        "average": 4.1,
+        "count": 141
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Hiking"
+      ],
+      "details": {
+        "material": "Aluminum",
+        "dimensions": {
+          "height": "30cm",
+          "diameter": "5cm"
+        },
+        "weight": "357g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": true,
+          "cold": false
+        },
+        "lifespan": "6 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "Japan",
+          "warranty": "2 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User78A",
+          "rating": 3,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User78B",
+          "rating": 5,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User78C",
+          "rating": 4,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=ThermaGuardBottle"
+    },
+    {
+      "id": 80,
+      "name": "BlueWave Ultra Steel",
+      "brand": "BlueWave",
+      "category": "Sport",
+      "capacity": "1.5L",
+      "price": 37.71,
+      "originalPrice": 47.37,
+      "discountPercent": 20,
+      "inStock": false,
+      "colorsAvailable": [
+        "Blue",
+        "Green"
+      ],
+      "tags": [
+        "eco-friendly",
+        "leak-proof"
+      ],
+      "isNew": true,
+      "saleCount": 750,
+      "ratings": {
+        "average": 3.5,
+        "count": 249
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Hiking",
+        "Travel",
+        "Home"
+      ],
+      "details": {
+        "material": "Glass",
+        "dimensions": {
+          "height": "22cm",
+          "diameter": "8cm"
+        },
+        "weight": "279g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": true,
+          "cold": false
+        },
+        "lifespan": "6 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "Japan",
+          "warranty": "1 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User79A",
+          "rating": 5,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User79B",
+          "rating": 4,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User79C",
+          "rating": 3,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=StreamlineBottle"
+    },
+    {
+      "id": 81,
+      "name": "AquaPure Classic Cup",
+      "brand": "AquaPure",
+      "category": "Travel",
+      "capacity": "1.5L",
+      "price": 37.99,
+      "originalPrice": 46.42,
+      "discountPercent": 18,
+      "inStock": true,
+      "colorsAvailable": [
+        "Orange"
+      ],
+      "tags": [
+        "insulated",
+        "durable"
+      ],
+      "isNew": false,
+      "saleCount": 695,
+      "ratings": {
+        "average": 3.7,
+        "count": 188
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Home",
+        "Hiking"
+      ],
+      "details": {
+        "material": "Plastic",
+        "dimensions": {
+          "height": "28cm",
+          "diameter": "10cm"
+        },
+        "weight": "327g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": false,
+          "cold": false
+        },
+        "lifespan": "3 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "Sweden",
+          "warranty": "1 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User80A",
+          "rating": 5,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User80B",
+          "rating": 4,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User80C",
+          "rating": 5,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=AquaBottle"
+    },
+    {
+      "id": 82,
+      "name": "EcoBottle Thermo Jug",
+      "brand": "EcoBottle",
+      "category": "Travel",
+      "capacity": "500ml",
+      "price": 36.94,
+      "originalPrice": 53.74,
+      "discountPercent": 31,
+      "inStock": true,
+      "colorsAvailable": [
+        "Orange",
+        "Purple",
+        "Yellow",
+        "White"
+      ],
+      "tags": [
+        "durable",
+        "stainless steel",
+        "lightweight",
+        "bpa-free"
+      ],
+      "isNew": true,
+      "saleCount": 3957,
+      "ratings": {
+        "average": 4.9,
+        "count": 252
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Camping",
+        "Office"
+      ],
+      "details": {
+        "material": "Plastic",
+        "dimensions": {
+          "height": "26cm",
+          "diameter": "10cm"
+        },
+        "weight": "274g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": false,
+          "cold": false
+        },
+        "lifespan": "4 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "Germany",
+          "warranty": "1 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User81A",
+          "rating": 5,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User81B",
+          "rating": 3,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User81C",
+          "rating": 5,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=StreamlineBottle"
+    },
+    {
+      "id": 83,
+      "name": "EcoBottle Thermo Cup",
+      "brand": "EcoBottle",
+      "category": "Sport",
+      "capacity": "1.5L",
+      "price": 45.28,
+      "originalPrice": 50.84,
+      "discountPercent": 11,
+      "inStock": true,
+      "colorsAvailable": [
+        "Green"
+      ],
+      "tags": [
+        "stainless steel",
+        "insulated"
+      ],
+      "isNew": false,
+      "saleCount": 2004,
+      "ratings": {
+        "average": 4.2,
+        "count": 145
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Gym"
+      ],
+      "details": {
+        "material": "Plastic",
+        "dimensions": {
+          "height": "26cm",
+          "diameter": "9cm"
+        },
+        "weight": "260g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": true,
+          "cold": true
+        },
+        "lifespan": "6 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "USA",
+          "warranty": "3 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User82A",
+          "rating": 5,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User82B",
+          "rating": 4,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User82C",
+          "rating": 4,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=StreamlineBottle"
+    },
+    {
+      "id": 84,
+      "name": "BlueWave Stainless Bottle",
+      "brand": "BlueWave",
+      "category": "Standard",
+      "capacity": "500ml",
+      "price": 10.66,
+      "originalPrice": 14.41,
+      "discountPercent": 26,
+      "inStock": true,
+      "colorsAvailable": [
+        "Silver",
+        "Black"
+      ],
+      "tags": [
+        "leak-proof",
+        "bpa-free"
+      ],
+      "isNew": true,
+      "saleCount": 3556,
+      "ratings": {
+        "average": 4.8,
+        "count": 482
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Home",
+        "Hiking"
+      ],
+      "details": {
+        "material": "Glass",
+        "dimensions": {
+          "height": "29cm",
+          "diameter": "5cm"
+        },
+        "weight": "270g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": true,
+          "cold": true
+        },
+        "lifespan": "9 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "USA",
+          "warranty": "2 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User83A",
+          "rating": 3,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User83B",
+          "rating": 4,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User83C",
+          "rating": 5,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=HydroBottle"
+    },
+    {
+      "id": 85,
+      "name": "BlueWave Pro Bottle",
+      "brand": "BlueWave",
+      "category": "Eco-Friendly",
+      "capacity": "500ml",
+      "price": 38.55,
+      "originalPrice": 50.95,
+      "discountPercent": 24,
+      "inStock": true,
+      "colorsAvailable": [
+        "Green",
+        "White",
+        "Red",
+        "Purple"
+      ],
+      "tags": [
+        "eco-friendly",
+        "lightweight",
+        "bpa-free"
+      ],
+      "isNew": true,
+      "saleCount": 4030,
+      "ratings": {
+        "average": 4.9,
+        "count": 126
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Office",
+        "Hiking"
+      ],
+      "details": {
+        "material": "Glass",
+        "dimensions": {
+          "height": "17cm",
+          "diameter": "10cm"
+        },
+        "weight": "270g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": true,
+          "cold": true
+        },
+        "lifespan": "4 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "Sweden",
+          "warranty": "3 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User84A",
+          "rating": 3,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User84B",
+          "rating": 3,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User84C",
+          "rating": 3,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=StreamlineBottle"
+    },
+    {
+      "id": 86,
+      "name": "AquaPure Ultra Steel",
+      "brand": "AquaPure",
+      "category": "Sport",
+      "capacity": "1.5L",
+      "price": 21.83,
+      "originalPrice": 28.49,
+      "discountPercent": 23,
+      "inStock": true,
+      "colorsAvailable": [
+        "Blue",
+        "Yellow",
+        "Red"
+      ],
+      "tags": [
+        "eco-friendly",
+        "insulated",
+        "durable",
+        "bpa-free"
+      ],
+      "isNew": false,
+      "saleCount": 2894,
+      "ratings": {
+        "average": 3.9,
+        "count": 128
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Camping",
+        "Gym",
+        "Office"
+      ],
+      "details": {
+        "material": "Glass",
+        "dimensions": {
+          "height": "22cm",
+          "diameter": "9cm"
+        },
+        "weight": "409g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": true,
+          "cold": true
+        },
+        "lifespan": "4 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "Germany",
+          "warranty": "1 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User85A",
+          "rating": 3,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User85B",
+          "rating": 4,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User85C",
+          "rating": 4,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=HydroBottle"
+    },
+    {
+      "id": 87,
+      "name": "Streamline Ultra Bottle",
+      "brand": "Streamline",
+      "category": "Premium",
+      "capacity": "1L",
+      "price": 47.24,
+      "originalPrice": 61.86,
+      "discountPercent": 24,
+      "inStock": true,
+      "colorsAvailable": [
+        "Orange",
+        "Silver"
+      ],
+      "tags": [
+        "spill-proof",
+        "lightweight",
+        "durable",
+        "insulated"
+      ],
+      "isNew": false,
+      "saleCount": 778,
+      "ratings": {
+        "average": 3.7,
+        "count": 389
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Travel",
+        "Hiking",
+        "Gym"
+      ],
+      "details": {
+        "material": "Plastic",
+        "dimensions": {
+          "height": "22cm",
+          "diameter": "7cm"
+        },
+        "weight": "426g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": true,
+          "cold": false
+        },
+        "lifespan": "7 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "Germany",
+          "warranty": "3 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User86A",
+          "rating": 5,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User86B",
+          "rating": 5,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User86C",
+          "rating": 5,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=AquaBottle"
+    },
+    {
+      "id": 88,
+      "name": "VitalHydrate Stainless Jug",
+      "brand": "VitalHydrate",
+      "category": "Sport",
+      "capacity": "750ml",
+      "price": 42.12,
+      "originalPrice": 56.8,
+      "discountPercent": 26,
+      "inStock": true,
+      "colorsAvailable": [
+        "Silver",
+        "White"
+      ],
+      "tags": [
+        "durable",
+        "eco-friendly",
+        "lightweight",
+        "leak-proof"
+      ],
+      "isNew": true,
+      "saleCount": 2779,
+      "ratings": {
+        "average": 4.5,
+        "count": 51
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Travel"
+      ],
+      "details": {
+        "material": "Plastic",
+        "dimensions": {
+          "height": "27cm",
+          "diameter": "6cm"
+        },
+        "weight": "418g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": false,
+          "cold": false
+        },
+        "lifespan": "6 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "USA",
+          "warranty": "1 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User87A",
+          "rating": 5,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User87B",
+          "rating": 3,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User87C",
+          "rating": 5,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=PureSipBottle"
+    },
+    {
+      "id": 89,
+      "name": "Streamline Classic Steel",
+      "brand": "Streamline",
+      "category": "Premium",
+      "capacity": "1L",
+      "price": 18.58,
+      "originalPrice": 21.74,
+      "discountPercent": 15,
+      "inStock": true,
+      "colorsAvailable": [
+        "Yellow"
+      ],
+      "tags": [
+        "leak-proof",
+        "stainless steel",
+        "spill-proof",
+        "lightweight"
+      ],
+      "isNew": true,
+      "saleCount": 2551,
+      "ratings": {
+        "average": 4.0,
+        "count": 141
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Gym",
+        "Office"
+      ],
+      "details": {
+        "material": "Plastic",
+        "dimensions": {
+          "height": "28cm",
+          "diameter": "8cm"
+        },
+        "weight": "335g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": false,
+          "cold": false
+        },
+        "lifespan": "10 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "USA",
+          "warranty": "3 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User88A",
+          "rating": 3,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User88B",
+          "rating": 3,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User88C",
+          "rating": 4,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=StreamlineBottle"
+    },
+    {
+      "id": 90,
+      "name": "Streamline Ultra Jug",
+      "brand": "Streamline",
+      "category": "Premium",
+      "capacity": "1L",
+      "price": 28.11,
+      "originalPrice": 33.91,
+      "discountPercent": 17,
+      "inStock": false,
+      "colorsAvailable": [
+        "Yellow",
+        "Silver",
+        "Purple"
+      ],
+      "tags": [
+        "spill-proof",
+        "leak-proof"
+      ],
+      "isNew": false,
+      "saleCount": 3184,
+      "ratings": {
+        "average": 4.7,
+        "count": 112
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Gym",
+        "Travel"
+      ],
+      "details": {
+        "material": "Plastic",
+        "dimensions": {
+          "height": "26cm",
+          "diameter": "8cm"
+        },
+        "weight": "474g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": true,
+          "cold": true
+        },
+        "lifespan": "10 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "Japan",
+          "warranty": "3 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User89A",
+          "rating": 5,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User89B",
+          "rating": 3,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User89C",
+          "rating": 3,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=BlueWaveBottle"
+    },
+    {
+      "id": 91,
+      "name": "PureSip Classic Jug",
+      "brand": "PureSip",
+      "category": "Eco-Friendly",
+      "capacity": "500ml",
+      "price": 47.14,
+      "originalPrice": 66.75,
+      "discountPercent": 29,
+      "inStock": false,
+      "colorsAvailable": [
+        "Red",
+        "Green"
+      ],
+      "tags": [
+        "leak-proof",
+        "bpa-free",
+        "stainless steel"
+      ],
+      "isNew": false,
+      "saleCount": 2255,
+      "ratings": {
+        "average": 4.5,
+        "count": 85
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Gym",
+        "Home"
+      ],
+      "details": {
+        "material": "Aluminum",
+        "dimensions": {
+          "height": "27cm",
+          "diameter": "9cm"
+        },
+        "weight": "319g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": true,
+          "cold": true
+        },
+        "lifespan": "5 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "China",
+          "warranty": "2 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User90A",
+          "rating": 3,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User90B",
+          "rating": 3,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User90C",
+          "rating": 5,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=VitalHydrateBottle"
+    },
+    {
+      "id": 92,
+      "name": "HydroMax Thermo Jug",
+      "brand": "HydroMax",
+      "category": "Sport",
+      "capacity": "1.5L",
+      "price": 42.6,
+      "originalPrice": 48.08,
+      "discountPercent": 11,
+      "inStock": true,
+      "colorsAvailable": [
+        "Yellow"
+      ],
+      "tags": [
+        "stainless steel",
+        "spill-proof",
+        "leak-proof"
+      ],
+      "isNew": true,
+      "saleCount": 1145,
+      "ratings": {
+        "average": 4.9,
+        "count": 269
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Office",
+        "Camping",
+        "Home"
+      ],
+      "details": {
+        "material": "Glass",
+        "dimensions": {
+          "height": "24cm",
+          "diameter": "6cm"
+        },
+        "weight": "381g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": false,
+          "cold": true
+        },
+        "lifespan": "3 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "Germany",
+          "warranty": "3 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User91A",
+          "rating": 5,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User91B",
+          "rating": 4,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User91C",
+          "rating": 4,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=CrystalFlowBottle"
+    },
+    {
+      "id": 93,
+      "name": "VitalHydrate Pro Jug",
+      "brand": "VitalHydrate",
+      "category": "Office",
+      "capacity": "500ml",
+      "price": 15.48,
+      "originalPrice": 21.95,
+      "discountPercent": 29,
+      "inStock": true,
+      "colorsAvailable": [
+        "Red",
+        "Purple",
+        "Blue",
+        "Green"
+      ],
+      "tags": [
+        "insulated",
+        "leak-proof"
+      ],
+      "isNew": false,
+      "saleCount": 1165,
+      "ratings": {
+        "average": 4.8,
+        "count": 313
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Camping"
+      ],
+      "details": {
+        "material": "Aluminum",
+        "dimensions": {
+          "height": "29cm",
+          "diameter": "5cm"
+        },
+        "weight": "410g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": false,
+          "cold": false
+        },
+        "lifespan": "4 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "Sweden",
+          "warranty": "2 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User92A",
+          "rating": 4,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User92B",
+          "rating": 3,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User92C",
+          "rating": 4,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=StreamlineBottle"
+    },
+    {
+      "id": 94,
+      "name": "EverCool Pro Steel",
+      "brand": "EverCool",
+      "category": "Travel",
+      "capacity": "750ml",
+      "price": 22.09,
+      "originalPrice": 27.11,
+      "discountPercent": 19,
+      "inStock": false,
+      "colorsAvailable": [
+        "Silver",
+        "Green",
+        "Red"
+      ],
+      "tags": [
+        "durable",
+        "lightweight",
+        "leak-proof"
+      ],
+      "isNew": true,
+      "saleCount": 950,
+      "ratings": {
+        "average": 3.9,
+        "count": 464
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Home",
+        "Camping"
+      ],
+      "details": {
+        "material": "Glass",
+        "dimensions": {
+          "height": "16cm",
+          "diameter": "10cm"
+        },
+        "weight": "271g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": false,
+          "cold": false
+        },
+        "lifespan": "6 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "Japan",
+          "warranty": "2 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User93A",
+          "rating": 5,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User93B",
+          "rating": 3,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User93C",
+          "rating": 4,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=HydroBottle"
+    },
+    {
+      "id": 95,
+      "name": "PureSip Pro Cup",
+      "brand": "PureSip",
+      "category": "Eco-Friendly",
+      "capacity": "1.5L",
+      "price": 30.19,
+      "originalPrice": 40.37,
+      "discountPercent": 25,
+      "inStock": true,
+      "colorsAvailable": [
+        "Purple",
+        "Orange",
+        "Silver"
+      ],
+      "tags": [
+        "leak-proof",
+        "spill-proof",
+        "bpa-free",
+        "stainless steel"
+      ],
+      "isNew": true,
+      "saleCount": 796,
+      "ratings": {
+        "average": 3.7,
+        "count": 47
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Camping"
+      ],
+      "details": {
+        "material": "Stainless Steel",
+        "dimensions": {
+          "height": "17cm",
+          "diameter": "7cm"
+        },
+        "weight": "219g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": true,
+          "cold": false
+        },
+        "lifespan": "10 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "USA",
+          "warranty": "3 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User94A",
+          "rating": 5,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User94B",
+          "rating": 4,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User94C",
+          "rating": 3,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=EverCoolBottle"
+    },
+    {
+      "id": 96,
+      "name": "HydroMax Stainless Bottle",
+      "brand": "HydroMax",
+      "category": "Premium",
+      "capacity": "500ml",
+      "price": 40.05,
+      "originalPrice": 56.93,
+      "discountPercent": 30,
+      "inStock": true,
+      "colorsAvailable": [
+        "Black"
+      ],
+      "tags": [
+        "stainless steel",
+        "durable"
+      ],
+      "isNew": true,
+      "saleCount": 3484,
+      "ratings": {
+        "average": 3.7,
+        "count": 174
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Travel"
+      ],
+      "details": {
+        "material": "Glass",
+        "dimensions": {
+          "height": "17cm",
+          "diameter": "5cm"
+        },
+        "weight": "416g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": false,
+          "cold": true
+        },
+        "lifespan": "4 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "Japan",
+          "warranty": "3 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User95A",
+          "rating": 4,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User95B",
+          "rating": 4,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User95C",
+          "rating": 5,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=AquaBottle"
+    },
+    {
+      "id": 97,
+      "name": "EcoBottle Ultra Steel",
+      "brand": "EcoBottle",
+      "category": "Premium",
+      "capacity": "500ml",
+      "price": 46.98,
+      "originalPrice": 57.02,
+      "discountPercent": 18,
+      "inStock": true,
+      "colorsAvailable": [
+        "Blue",
+        "White",
+        "Orange",
+        "Black"
+      ],
+      "tags": [
+        "durable",
+        "insulated"
+      ],
+      "isNew": true,
+      "saleCount": 534,
+      "ratings": {
+        "average": 4.1,
+        "count": 308
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Office",
+        "Gym",
+        "Camping"
+      ],
+      "details": {
+        "material": "Glass",
+        "dimensions": {
+          "height": "22cm",
+          "diameter": "5cm"
+        },
+        "weight": "442g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": false,
+          "cold": true
+        },
+        "lifespan": "5 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "USA",
+          "warranty": "1 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User96A",
+          "rating": 5,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User96B",
+          "rating": 4,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User96C",
+          "rating": 3,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=EcoBottle"
+    },
+    {
+      "id": 98,
+      "name": "HydroMax Thermo Steel",
+      "brand": "HydroMax",
+      "category": "Office",
+      "capacity": "750ml",
+      "price": 34.54,
+      "originalPrice": 42.16,
+      "discountPercent": 18,
+      "inStock": true,
+      "colorsAvailable": [
+        "Black"
+      ],
+      "tags": [
+        "bpa-free",
+        "leak-proof",
+        "eco-friendly",
+        "insulated"
+      ],
+      "isNew": true,
+      "saleCount": 4897,
+      "ratings": {
+        "average": 3.5,
+        "count": 311
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Gym"
+      ],
+      "details": {
+        "material": "Aluminum",
+        "dimensions": {
+          "height": "17cm",
+          "diameter": "8cm"
+        },
+        "weight": "351g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": true,
+          "cold": false
+        },
+        "lifespan": "10 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "USA",
+          "warranty": "1 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User97A",
+          "rating": 4,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User97B",
+          "rating": 5,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User97C",
+          "rating": 5,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=ThermaGuardBottle"
+    },
+    {
+      "id": 99,
+      "name": "EcoBottle Pro Jug",
+      "brand": "EcoBottle",
+      "category": "Eco-Friendly",
+      "capacity": "500ml",
+      "price": 43.02,
+      "originalPrice": 63.23,
+      "discountPercent": 32,
+      "inStock": false,
+      "colorsAvailable": [
+        "Purple",
+        "Green",
+        "White"
+      ],
+      "tags": [
+        "insulated",
+        "lightweight"
+      ],
+      "isNew": false,
+      "saleCount": 830,
+      "ratings": {
+        "average": 4.4,
+        "count": 120
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Gym",
+        "Travel",
+        "Home"
+      ],
+      "details": {
+        "material": "Glass",
+        "dimensions": {
+          "height": "26cm",
+          "diameter": "7cm"
+        },
+        "weight": "388g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": true,
+          "cold": true
+        },
+        "lifespan": "8 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "China",
+          "warranty": "2 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User98A",
+          "rating": 4,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User98B",
+          "rating": 5,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User98C",
+          "rating": 4,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=AquaBottle"
+    },
+    {
+      "id": 100,
+      "name": "EverCool Ultra Jug",
+      "brand": "EverCool",
+      "category": "Premium",
+      "capacity": "500ml",
+      "price": 39.17,
+      "originalPrice": 50.85,
+      "discountPercent": 23,
+      "inStock": false,
+      "colorsAvailable": [
+        "Purple"
+      ],
+      "tags": [
+        "bpa-free",
+        "spill-proof"
+      ],
+      "isNew": true,
+      "saleCount": 2048,
+      "ratings": {
+        "average": 5.0,
+        "count": 231
+      },
+      "keyFeatures": [
+        "Durable construction",
+        "Leak-proof design",
+        "Eco-friendly materials"
+      ],
+      "usageScenarios": [
+        "Hiking",
+        "Office",
+        "Travel"
+      ],
+      "details": {
+        "material": "Plastic",
+        "dimensions": {
+          "height": "26cm",
+          "diameter": "5cm"
+        },
+        "weight": "316g",
+        "features": [
+          "Leak-proof",
+          "BPA-Free",
+          "Insulated"
+        ],
+        "supports": {
+          "hot": false,
+          "cold": false
+        },
+        "lifespan": "3 years",
+        "careInstructions": [
+          "Hand wash recommended",
+          "Avoid freezing",
+          "Use mild detergent"
+        ],
+        "manufactureInfo": {
+          "country": "Japan",
+          "warranty": "3 years"
+        }
+      },
+      "reviews": [
+        {
+          "user": "User99A",
+          "rating": 5,
+          "comment": "Great bottle!"
+        },
+        {
+          "user": "User99B",
+          "rating": 5,
+          "comment": "Really useful."
+        },
+        {
+          "user": "User99C",
+          "rating": 5,
+          "comment": "Highly recommended."
+        }
+      ],
+      "image": "https://placehold.co/200x200/forestgreen/white?font=lora&text=EcoBottle"
+    }
+  ]
+}
